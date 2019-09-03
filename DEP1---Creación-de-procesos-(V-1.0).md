@@ -7,9 +7,8 @@
 * Tener un medio visual accesible
     
 # Tabla de especificación
-
-    <table>
-        <thead>
+<table>
+    <thead>
         <tr>
             <td>
                 <h3>Fases</h3>
@@ -21,8 +20,8 @@
                 <h3>P.A</h3>
             </td>
         </tr>
-        </thead>
-        <tbody>
+    </thead>
+    <tbody>
         <tr>
             <td>
                 1.- Definir el propósito
@@ -142,8 +141,8 @@
                 Pendiente
             </td>
         </tr>
-        </tbody>
-    </table>
+    </tbody>
+</table>
 
 # Resultado
 * Un proceso nuevo
