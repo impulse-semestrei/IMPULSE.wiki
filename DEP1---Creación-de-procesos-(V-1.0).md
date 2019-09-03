@@ -11,10 +11,10 @@
     <thead>
         <tr>
             <td>
-                <h3>Pasos</h3>
+                <h3>Fases</h3>
             </td>
             <td>
-                <h3>Criterio de paso</h3>
+                <h3>Pasos</h3>
             </td>
             <td>
                 <h3>P.A</h3>
