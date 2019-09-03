@@ -2,7 +2,7 @@
 * Homologar criterios de creación de procesos
 
 # Criterios de entrada
-* El proceso debe ser relavante
+* El proceso debe ser relevante
 * Deben de estar la mayoría de todos los involucrados
 * Tener un medio visual accesible
 
@@ -45,8 +45,8 @@
                         Entre todos los involucrados responder
                         <ul>
                             <li>¿Por qué? y ¿Para qué?</li>
-                            <li><a href="#">Métodos sugeridos</a></li>
-                            <li><a href="#">Política Aplicable</a></li>
+                            <li><a target="_blank" href="#">Métodos sugeridos</a></li>
+                            <li><a target="_blank" href="#">Política Aplicable</a></li>
                         </ul>
                     </li>
                 </ul>
@@ -106,7 +106,7 @@
             <td>
                 <ul>
                     <li>Voto unánime para aceptar el proceso</li>
-                    <li><a href="#">Política Aplicable</a></li>
+                    <li><a target="_blank" href="#">Política Aplicable</a></li>
                 </ul>
             </td>
             <td>
@@ -133,7 +133,7 @@
             <td>
                 <ul>
                     <li>Designar encargado</li>
-                    <li>Consultar formato para wiki</li>
+                    <li>target="_blank" href="https://github.com/impulse-semestrei/Documentos/blob/master/plantilla_procesos.txt"Consultar formato para wiki</li>
                     <li>Subir a la wiki</li>
                 </ul>
             </td>
