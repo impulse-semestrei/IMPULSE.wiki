@@ -56,7 +56,7 @@
                 Pendiente
             </td>
         </tr>
-        <tr>
+
         <tr>
             <td>
                 3.- Definir nombre del proceso
