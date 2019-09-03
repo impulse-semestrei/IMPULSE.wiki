@@ -1,5 +1,3 @@
-Para agregar un nuevo proceso asegúrate de seguir los siguientes pasos
-
 ## 1.- Crearle su propia página dentro de la wiki, para hacer esto debes darle al botón de _New Page_ dentro de la pestaña de wiki
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/NewPage.png)
 
