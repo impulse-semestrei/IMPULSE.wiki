@@ -1,12 +1,13 @@
 # Propósito
-    * Homologar criterios de creación de procesos
+* Homologar criterios de creación de procesos
     
-    # Criterios de entrada
-    * El proceso debe ser relevante
-    * Deben de estar la mayoría de todos los involucrados
-    * Tener un medio visual accesible
+# Criterios de entrada
+* El proceso debe ser relevante
+* Deben de estar la mayoría de todos los involucrados
+* Tener un medio visual accesible
     
-    # Tabla de especificación
+# Tabla de especificación
+
     <table>
         <thead>
         <tr>
