@@ -5,7 +5,7 @@
 
 Para esto tendrás que asegurarte de 2 cosas
 1. Que el nombre del proceso respete la [nomenclatura](https://github.com/impulse-semestrei/Documentos/wiki/Nomenclatura) del departamento
-2. Que el contenido siga el formato establecido en la [plantilla base](https://github.com/impulse-semestrei/Documentos/blob/master/Plantillas/plantilla_procesos.txt)
+2. Que el contenido siga el formato establecido en la [plantilla base](https://github.com/impulse-semestrei/Documentos/blob/master/Plantillas/plantilla_procesos.txt) igual asegúrate de que el _Edit mode_ sea Markdown
 
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/ContentPage.png)
 
@@ -13,3 +13,5 @@ Para esto tendrás que asegurarte de 2 cosas
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/SavePage.png)
 
 ## 4.- Ya agregaste el proceso a la wiki, ahora lo que falta es actualizar el mapa de procesos del departamento
+
+## 5.- Ya agregaste el proceso a la wiki, ahora lo que falta es actualizar el mapa de procesos del departamento
