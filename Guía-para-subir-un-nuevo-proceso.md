@@ -4,7 +4,9 @@
 ## 2.- Una vez dentro, te saldrá la opción para agregarle el contenido a la página, aquí es donde se colocarán el propósito, criterios de entrada, tabla de especificación y resultado de cada proceso
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/ContentPage.png)
 
-Para esto tendrás que asegurarte de que el contenido siga el formato establecido en la [plantilla base](https://github.com/impulse-semestrei/Documentos/blob/master/Plantillas/plantilla_procesos.txt)
+Para esto tendrás que asegurarte de 2 cosas
+1. Que el nombre del proceso respete la [nomenclatura](https://github.com/impulse-semestrei/Documentos/wiki/Nomenclatura) del departamento
+2. Que el contenido siga el formato establecido en la [plantilla base](https://github.com/impulse-semestrei/Documentos/blob/master/Plantillas/plantilla_procesos.txt)
 
 ## 3.- Una vez te hayas asegurado de que la información está correcta, procederás a darle al botón de guardar
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/SavePage.png)
