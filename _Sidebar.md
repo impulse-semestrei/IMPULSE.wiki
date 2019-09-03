@@ -1,8 +1,9 @@
 Secciones
 
 <ul>
-     <li><a href="#">Home</a></li>
+     <li><a href="#">Nosotros</a></li>
      <li><a href="#">Nomenclatura</a></li>
+     <li><a href="#">Lista de Procesos</a></li>
 </ul>
 
 Plantillas
