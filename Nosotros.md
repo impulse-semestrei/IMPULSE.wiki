@@ -1,5 +1,3 @@
-# Información de IMPULSE
-
 ## Misión
 Brindar soluciones de calidad en software adecuadas a las necesidades de nuestros clientes.
 
