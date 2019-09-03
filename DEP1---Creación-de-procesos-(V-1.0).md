@@ -1,14 +1,14 @@
 # Propósito
-* Homologar criterios de creación de procesos
-
-# Criterios de entrada
-* El proceso debe ser relevante
-* Deben de estar la mayoría de todos los involucrados
-* Tener un medio visual accesible
-
-# Tabla de especificación
-<table>
-    <thead>
+    * Homologar criterios de creación de procesos
+    
+    # Criterios de entrada
+    * El proceso debe ser relevante
+    * Deben de estar la mayoría de todos los involucrados
+    * Tener un medio visual accesible
+    
+    # Tabla de especificación
+    <table>
+        <thead>
         <tr>
             <td>
                 <h3>Fases</h3>
@@ -20,9 +20,9 @@
                 <h3>P.A</h3>
             </td>
         </tr>
-    </thead>
-    <tbody>
-          <tr>
+        </thead>
+        <tbody>
+        <tr>
             <td>
                 1.- Definir el propósito
             </td>
@@ -56,7 +56,6 @@
                 Pendiente
             </td>
         </tr>
-
         <tr>
             <td>
                 3.- Definir nombre del proceso
@@ -70,7 +69,6 @@
                 OPD (1.3)
             </td>
         </tr>
-      
         <tr>
             <td>
                 4.- Definir los criterios de entrada
@@ -101,7 +99,7 @@
                 Pendiente
             </td>
         </tr>
-       
+        <tr>
             <td>
                 6.- Revisar proceso
             </td>
@@ -143,8 +141,8 @@
                 Pendiente
             </td>
         </tr>
-    </tbody>
-</table>
+        </tbody>
+    </table>
 
 # Resultado
 * Un proceso nuevo
