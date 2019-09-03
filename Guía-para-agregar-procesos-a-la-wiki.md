@@ -12,6 +12,4 @@ Para esto tendrás que asegurarte de 2 cosas
 ## 3.- Una vez te hayas asegurado de que la información está correcta, procederás a darle al botón de guardar
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Agregar%20Proceso/SavePage.png)
 
-## 4.- Ya agregaste el proceso a la wiki, ahora lo que falta es actualizar el mapa de procesos del departamento
-
-## 5.- Ya agregaste el proceso a la wiki, ahora lo que falta es actualizar el mapa de procesos del departamento
+## 4.- Ya agregaste la página del proceso a la wiki, pero ahora lo que falta es actualizar tanto la lista y mapa de procesos del departamento o proyecto correspondiente
