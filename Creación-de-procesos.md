@@ -133,7 +133,7 @@
             <td>
                 <ul>
                     <li>Designar encargado</li>
-                    <li>target="_blank" href="https://github.com/impulse-semestrei/Documentos/blob/master/plantilla_procesos.txt"Consultar formato para wiki</li>
+                    <li><a target="_blank" href="https://github.com/impulse-semestrei/Documentos/blob/master/plantilla_procesos.txt">Consultar formato para wiki</a></li>
                     <li>Subir a la wiki</li>
                 </ul>
             </td>
