@@ -2,7 +2,7 @@
 * Homologar criterios de creación de procesos
     
 # Criterios de entrada
-* El proceso debe ser relevante
+* El propósito debe ser relevante
 * Deben de estar la mayoría de todos los involucrados
 * Tener un medio visual accesible
     
