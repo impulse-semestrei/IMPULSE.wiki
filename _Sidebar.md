@@ -3,7 +3,6 @@
 <ul>
      <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Index">Index</a></li>
      <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Nosotros">Nosotros</a></li>
-     <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Nomenclatura">Nomenclatura</a></li>
      <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Lista-de-procesos">Lista de Procesos</a></li>
 </ul>
 
@@ -17,4 +16,5 @@
 
 <ul>
      <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Guía-para-agregar-procesos-a-la-wiki">Guía para agregar procesos a la wiki</a></li>
+     <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Nomenclatura">Guía para usar la nomenclatura del departamento</a></li>
 </ul>
