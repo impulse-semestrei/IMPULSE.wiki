@@ -1,20 +1,18 @@
 Secciones
 
 <ul>
-     <li>1</li>
-     <li>2</li>
-     <li>3</li>
+     <li><a href="#">Home</a></li>
+     <li><a href="#">Nomenclatura</a></li>
 </ul>
 
 Plantillas
 
 <ul>
-     <li><a target="_blank" href="https://github.com/impulse-semestrei/Documentos/blob/master/plantilla_procesos.txt">Procesos</a></li>
+     <li><a href="https://github.com/impulse-semestrei/Documentos/blob/master/plantilla_procesos.txt">Procesos</a></li>
 </ul>
 
 Guías
 
 <ul>
-     <li>1</li>
-     <li>2</li>
+     <li><a href="#">Guía para agregar procesos a la wiki</a></li>
 </ul>
