@@ -15,5 +15,5 @@ Plantillas
 Guías
 
 <ul>
-     <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Guía-para-subir-un-nuevo-proceso">Guía para agregar procesos a la wiki</a></li>
+     <li><a href="https://github.com/impulse-semestrei/Documentos/wiki/Guía-para-agregar-procesos-a-la-wiki">Guía para agregar procesos a la wiki</a></li>
 </ul>
