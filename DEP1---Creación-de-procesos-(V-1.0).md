@@ -22,22 +22,9 @@
         </tr>
     </thead>
     <tbody>
-        <tr>
+          <tr>
             <td>
-                1.- Definir nombre del proceso
-            </td>
-            <td>
-                <ul>
-                    <li>Consultar y aplicar la nomenclatura de procesos de impulse</li>
-                </ul>
-            </td>
-            <td>
-                OPD (1.3)
-            </td>
-        </tr>
-        <tr>
-            <td>
-                2.- Definir el propósito
+                1.- Definir el propósito
             </td>
             <td>
                 <ul>
@@ -57,7 +44,36 @@
         </tr>
         <tr>
             <td>
-                3.- Definir los criterios de entrada
+                2.- Definir resultado
+            </td>
+            <td>
+                <ul>
+                    <li>Especificar la salida del proceso</li>
+                    <li>Definir criterios de salida</li>
+                </ul>
+            </td>
+            <td>
+                Pendiente
+            </td>
+        </tr>
+        <tr>
+        <tr>
+            <td>
+                3.- Definir nombre del proceso
+            </td>
+            <td>
+                <ul>
+                    <li>Consultar y aplicar la nomenclatura de procesos de impulse</li>
+                </ul>
+            </td>
+            <td>
+                OPD (1.3)
+            </td>
+        </tr>
+      
+        <tr>
+            <td>
+                4.- Definir los criterios de entrada
             </td>
             <td>
                 <ul>
@@ -72,34 +88,20 @@
         </tr>
         <tr>
             <td>
-                4.- Definir tabla de pasos
+                5.- Definir tabla de pasos
             </td>
             <td>
                 <ul>
-                    <li>Definir pasos</li>
-                    <li>Desarrollo de los criterios de los pasos</li>
-                    <li>Consultar y definir PA</li>
+                    <li>Definir fases del proceso.</li>
+                    <li>Desarrollo de los pasos de cada fase.</li>
+                    <li>Consultar y definir P.A.</li>
                 </ul>
             </td>
             <td>
                 Pendiente
             </td>
         </tr>
-        <tr>
-            <td>
-                5.- Definir resultado
-            </td>
-            <td>
-                <ul>
-                    <li>Especificar la salida del proceso</li>
-                    <li>Definir criterios de salida</li>
-                </ul>
-            </td>
-            <td>
-                Pendiente
-            </td>
-        </tr>
-        <tr>
+       
             <td>
                 6.- Revisar proceso
             </td>
