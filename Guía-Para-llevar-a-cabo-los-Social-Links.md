@@ -1,7 +1,7 @@
 ##Preguntarle por su vida 
 Pregúntale a la persona acerca de ¿Cómo está?¿cómo se siente el día de hoy?¿Cómo le fue el fin de semana o si tiene planes?
 
-##Tu rol, parte en el equipo
+# Tu rol, parte en el equipo
 Preguntar acerca de cuáles son sus actividades y responsabilidades
 
 ##¿Cómo te sientes trabajando con tu equipo actual?
