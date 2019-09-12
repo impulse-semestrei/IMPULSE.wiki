@@ -46,7 +46,7 @@
             </td>
             <td>
                 <ul>
-                    <li href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-Para-llevar-a-cabo-los-Social-Links">Consultar la guía para social links</li>
+                    <li> <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-Para-llevar-a-cabo-los-Social-Links">Consultar la guía para social links</a></li>
                     <li>Anotar observaciones. Es importante registrar cosas a las cuales se les da  seguimiento         (objetivos personales, problemas en el ambiente laboral, motivación, satisfacción y compromiso)<li>
                 </ul>
             </td>
