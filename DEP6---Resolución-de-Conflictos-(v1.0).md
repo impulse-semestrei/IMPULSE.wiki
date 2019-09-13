@@ -1,5 +1,5 @@
 ﻿# Propósito
-- Resolver un conflicto que exista en Impulse. .<br>
+- Resolver un conflicto que exista en Impulse.<br>
 
 
 # Criterios de entrada
