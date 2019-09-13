@@ -66,3 +66,19 @@
                Vacío
             </td>
         </tr>
+        <tr>
+            <td>
+                4.- Preguntar a la otra persona si desea una acción concreta de mi parte
+            </td>
+            <td>
+                <ul>
+                    <li>Pedir el punto de vista de la persona del conflicto</li>
+                    <li>Escuchar con ánimos de entender su lado y considerar lo que se pide</li>
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+    </tbody>
+</table>
