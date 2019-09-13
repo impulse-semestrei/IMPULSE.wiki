@@ -69,12 +69,11 @@
         </tr>
         <tr>
             <td>
-                4.- Preguntar a la otra persona si desea una acción concreta de mi parte
+                4.- Registrar nuevas tareas al To-Do List
             </td>
             <td>
                 <ul>
-                    <li>Pedir el punto de vista de la persona del conflicto</li>
-                    <li>Escuchar con ánimos de entender su lado y considerar lo que se pide</li>
+                    <li>Anotar cualquier nueva idea que se hayan propuesto</li>
                 </ul>
             </td>
             <td>
@@ -83,33 +82,22 @@
         </tr>
          <tr>
             <td>
-                5.- Acuerdo o decisión
+                5.-  Priorización y asignación de tareas
             </td>
             <td>
                 <ul>
-                    <li>Llegar a un acuerdo sobre las acciones a seguir sobre el conflicto.</li>
-                    <li>Puede ser una propuesta de solución y compromiso hacia ella, o necesitar escalar el conflicto con el comité de ética.</li>
+                    <li>Reasignar prioridades dependiendo de los estados de los proyectos y el departamento.</li>
+                    <li>Asignar las tareas de mayor prioridad e importancia como actividades del día.</li>
                 </ul>
             </td>
             <td>
                Vacío
             </td>
         </tr>
-        <tr>
-            <td>
-                6.- Registro
-            </td>
-            <td>
-                <ul>
-                    <li>Hacer anotaciones sobre la sesión, al igual que un registro del acuerdo.</li>
-                    <li>Idealmente un escrito con un resumen de la situación, las propuestas de acciones concretas, y el acuerdo al que se llegó.</li>
-                </ul>
-            </td>
-            <td>
-               Vacío
-            </td>
-        </tr>
-</table>
+      </table>
 
 # Resultado
-- Un acuerdo para solucionar un conflicto.
+- Actualización de To-Do List
+- Agregar entrada en bitácora de estados de proyecto
+- Minuta
+
