@@ -93,16 +93,12 @@
                 <ul>
                     <li>Permitir por lo menos 4 horas para que el contador comunique una autorización o un     rechazo</li>
                     <li>El contador comunicará esta decisión como comentario en la propuesta en el canal de “Chopping”</li>
- 
                 </ul>
             </td>
             <td>
                Vacío
             </td>
         </tr>
-
-       
-
     </tbody>
 </table>
 
