@@ -58,9 +58,49 @@
                Vacío
             </td>
         </tr>
+        <td>
+                3.- Leer meticulosamente y tomar en cuenta los comentarios y sugerencias
+            </td>
+            <td>
+                <ul>
+                    <li>Dejar por lo menos 24 horas para que los interesados puedan dar a conocer su opinión</li>
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+        <td>
+                4.- Llevar una propuesta al contador de Impulse y su asesor 
+            </td>
+            <td>
+                <ul>
+                    <li>Comunicar al contador la compra que se quiere realizar y el presupuesto  que se necesita</li>
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+         <td>
+                5.- Esperar la decisión final del contador y su asesor
+            </td>
+            <td>
+                <ul>
+                    <li>Permitir por lo menos 4 horas para que el contador comunique una autorización o un     rechazo</li>
+                    <li>El contador comunicará esta decisión como comentario en la propuesta en el canal de “Chopping”</li>
+ 
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+
+       
 
     </tbody>
 </table>
 
 # Resultado
-* User stories con Agile Points y estimaciones
+- Autorización o rechazo de compra
