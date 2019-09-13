@@ -108,8 +108,6 @@
                Vacío
             </td>
         </tr>
-
-    </tbody>
 </table>
 
 # Resultado
