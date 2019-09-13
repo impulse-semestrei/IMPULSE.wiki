@@ -80,5 +80,37 @@
                Vacío
             </td>
         </tr>
+         <tr>
+            <td>
+                5.- Acuerdo o decisión
+            </td>
+            <td>
+                <ul>
+                    <li>Llegar a un acuerdo sobre las acciones a seguir sobre el conflicto.</li>
+                    <li>Puede ser una propuesta de solución y compromiso hacia ella, o necesitar escalar el conflicto con el comité de ética.</li>
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+        <tr>
+            <td>
+                6.- Registro
+            </td>
+            <td>
+                <ul>
+                    <li>Hacer anotaciones sobre la sesión, al igual que un registro del acuerdo.</li>
+                    <li>Idealmente un escrito con un resumen de la situación, las propuestas de acciones concretas, y el acuerdo al que se llegó.</li>
+                </ul>
+            </td>
+            <td>
+               Vacío
+            </td>
+        </tr>
+
     </tbody>
 </table>
+
+# Resultado
+- Un acuerdo para solucionar un conflicto.
