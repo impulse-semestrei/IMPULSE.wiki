@@ -45,7 +45,8 @@
                 Vacío 
             </td>
         </tr>
-        <td>
+        <tr>
+            <td>
                 2.- Escribir la propuesta en el canal de slack “Chopping”
             </td>
             <td>
@@ -58,7 +59,8 @@
                Vacío
             </td>
         </tr>
-        <td>
+        <tr>
+            <td>
                 3.- Leer meticulosamente y tomar en cuenta los comentarios y sugerencias
             </td>
             <td>
@@ -70,7 +72,8 @@
                Vacío
             </td>
         </tr>
-        <td>
+        <tr>
+            <td>
                 4.- Llevar una propuesta al contador de Impulse y su asesor 
             </td>
             <td>
@@ -82,7 +85,8 @@
                Vacío
             </td>
         </tr>
-         <td>
+        <tr>
+            <td>
                 5.- Esperar la decisión final del contador y su asesor
             </td>
             <td>
