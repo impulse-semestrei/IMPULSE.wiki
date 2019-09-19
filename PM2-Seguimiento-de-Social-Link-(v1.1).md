@@ -26,9 +26,24 @@
         </tr>
     </thead>
     <tbody>
+         <tr>
+            <td>
+                1.- Agendar la entrevista
+            </td>
+            <td>
+                <ul>
+                    <li>Crear Espacios para los Social Links en el calendario de Impulse</li>
+                    <li>Publicar en Slack las ligas</li>
+                </ul>
+            </td>
+            <td>
+                Vacío
+            </td>
+        </tr>
+
         <tr>
             <td>
-                1.- Comenzar la entrevista
+                2.- Comenzar la entrevista
             </td>
             <td>
                 <ul>
@@ -42,7 +57,7 @@
         </tr>
         <tr>
             <td>
-                2.- Conversar con el entrevistado (10 - 15 min.)
+                3.- Conversar con el entrevistado (10 - 15 min.)
             </td>
             <td>
                 <ul>
@@ -56,7 +71,7 @@
         </tr>
         <tr>
             <td>
-                3.- Finalizar la entrevista
+                4.- Finalizar la entrevista
             </td>
             <td>
                 <ul>
@@ -70,7 +85,7 @@
         </tr>
         <tr>
             <td>
-                4.- Compartir notas y observaciones con el otro PM.
+                5.- Compartir notas y observaciones con el otro PM.
             </td>
             <td>
                 <ul>
