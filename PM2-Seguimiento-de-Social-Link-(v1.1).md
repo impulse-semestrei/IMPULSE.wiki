@@ -40,7 +40,6 @@
                 Vacío
             </td>
         </tr>
-
         <tr>
             <td>
                 2.- Comenzar la entrevista
