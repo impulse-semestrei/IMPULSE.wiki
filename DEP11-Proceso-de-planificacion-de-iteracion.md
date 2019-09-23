@@ -7,7 +7,7 @@
 # Criterios de entrada
 * Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
 * Materiales presentes: Pizarron, plumones, post-it<br>
-* work item stack priorizada<br>
+* Work item stack priorizada<br>
 * Matriz de trazabilidad
 
 # Tabla de especificación
@@ -33,7 +33,7 @@
             <td>
                 <ul>
                     <li>Planear disponibilidad de equipo</li>
-                    <li>Seleccionar items de trabajo</li>
+                    <li>Seleccionar items de trabajo de acuerdo a su prioridad</li>
                      <li>Obtener detalles del item</li>
                 </ul>
             </td>
