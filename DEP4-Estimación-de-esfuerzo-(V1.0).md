@@ -30,14 +30,7 @@
                 <ul>
                     <li>Asignar user stories:</li>
                     <ul>
-                        <li>Hacer una tabla con secuencia fibonacci en los headers</li>
-                        <li>Repartir la misma cantidad de User Stories a cada miembro del equipo</li>
-                        <li>Cada miembro acomoda cada uno de sus requisitos en la columna que considere adecuada</li>
-                        <li>Para cada requisito:</li>
-                        <ul>
-                            <li>Se pide objeciones de cada requisito</li>
-                            <li>Si hay objeciones, se discute y se cambian agile points</li>
-                        </ul>
+                        <li>Seguir las acciones recomendadas en la <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-asignaci%C3%B3n-de-Agile-Points">guía anexa</li>
                     </ul>
                 </ul>
             </td>
