@@ -66,6 +66,7 @@
                 </ul>
             </td>
             <td>
+                Pendiente
             </td>
         </tr>
          <tr>
@@ -78,6 +79,7 @@
                 </ul>
             </td>
             <td>
+               Pendiente
             </td>
         </tr>
         <tr>
