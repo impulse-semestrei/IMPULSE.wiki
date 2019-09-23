@@ -31,7 +31,8 @@
             </td>
             <td>
                 <ul>
-                    <li>Agarrar items de trabajo según la prioridad</li>
+                    <li>Planear disponibilidad de equipo</li>
+                    <li>Seleccionar items de trabajo</li>
                      <li>Obtener detalles del item</li>
                 </ul>
             </td>
@@ -41,19 +42,20 @@
         </tr>
         <tr>
           <td>
-                2.- Analisis
+                2.- Modelar
             </td>
             <td>
                 <ul>
                     <li>Modelas una solución potencial</li>
-                    <li>Actualizar estimación con el proceso definido</li>
-                    <li>Documentar estimación del planning project</li>
-                    <li>Si es posible realizar un item nuevo, regresara fase de selección</li>
+                    <li>Despomponer el item en tareas</li>
+                    <li>Mapear items a US</li>
+                    <li>Enrolar tareas</li>
+                    <li>Actualizar estimacion de iteracion</li>
                 </ul>
             </td>
             <td>
-               
-                CMS62
+                <li> RM SP 1.4 </li>
+                 <li>PP SP 2.4 </li>
             </td>
         </tr>
         <tr>
@@ -62,12 +64,13 @@
             </td>
             <td>
                 <ul>
-                    <li>Analizar si se puede llevar acabo el plan</li>
+                    <li>Revisar la sensatez del plan(sanity check)</li>
                     <li>Compromiso del equipo</li>
                 </ul>
             </td>
             <td>
-               <span></span>
+               <li>PP SP 2.4</li>
+               <li>RM SP1.2</li>
             </td>
         </tr>
     </tbody>
