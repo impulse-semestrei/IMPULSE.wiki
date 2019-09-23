@@ -68,9 +68,23 @@
             <td>
             </td>
         </tr>
+         <tr>
+            <td>
+                4.- Notificar a Vinculación
+            </td>
+            <td>
+                <ul>
+                    <li>En caso de tener un problema de consecuencias legales o de ser relevante a vinculación, enviar un correo a Estéfano para notificarlo de la situación</li>
+                    <li>Buscar contingentes legales</li>
+                    <li>Buscar contingentes morales</li>
+                </ul>
+            </td>
+            <td>
+            </td>
+        </tr>
         <tr>
             <td>
-                4.- Plan de acción
+                5.- Plan de acción
             </td>
             <td>
                 <ul>
