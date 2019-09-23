@@ -8,6 +8,7 @@
 * Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
 * Materiales presentes: Pizarron, plumones, post-it<br>
 * work item stack priorizada<br>
+* Matriz de trazabilidad
 
 # Tabla de especificación
 <table>
