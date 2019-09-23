@@ -52,7 +52,7 @@
             <td>
                 <ul>
                     <li>Analizar en equipo la eficacia del cambio considerando la necesidad que lo origina</li>
-                    <li>Evaluar impacto del cambio en el proyecto</li>
+                    <li>Evaluar impacto del cambio en el proyecto(<a href="#">guia para calcular impacto de cambio</a>)</li>
                 </ul>
             </td>
             <td>
@@ -65,11 +65,10 @@
             </td>
             <td>
                 <ul>
-                    <li>Verificar impacto de cambio (<a href="#">guia para calcular impacto de cambio</a>)</li>
-                         <li> Notificarle impacto a involucrados y la proirizacion que se le quiere dar a dicho cambio</li>
                     <li>Aceptar o rechazar cambio</li>
                          Si es aceptado(<a href="#">guia para aceptar cambios</a>):
                          <ul>
+                             <li> Notificarle impacto a involucrados y la proirizacion que se le quiere dar a dicho cambio</li>
                               <li>Actualizar traceability matrix (<a href="#">seguir guia de trazabilidad</a>)</li>
                               <li>Actualizar lista de US (<a href="#">seguir proceso de CMS</a>)</li>
                                <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de trabajo </a>)</li>
