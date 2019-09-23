@@ -51,7 +51,7 @@
                     <li>Despomponer el item en tareas</li>
                     <li>Mapear items a US</li>
                     <li>Enrolar tareas</li>
-                    <li>Actualizar estimacion de iteracion</li>
+                    <li>Actualizar estimación de iteración</li>
                 </ul>
             </td>
             <td>
