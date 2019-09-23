@@ -78,5 +78,5 @@
 </table>
 
 # Resultado
-Work item stack actualizado
-Plan del proyecto actualizado
+* Work item stack actualizado
+* Plan del proyecto actualizado
