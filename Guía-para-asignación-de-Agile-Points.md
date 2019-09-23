@@ -6,7 +6,7 @@ Estimar el esfuerzo de cada User Story.
 * Post-its con las User Stories
 
 # Actividades sugeridas
-<ul>
+<ol>
     <li>Crear una tabla en la que los encabezados sean los primeros seis numeros de la serie de Fibonacci. (Ejemplo en imagen anexa)</li>
     <li>Repartir la misma cantidad de User Stories entre todos los miembros del equipo.</li>
     <li>Cada miembro acomoda en la tabla las User Stories, en la columna que considere adecuada.</li>
@@ -19,6 +19,6 @@ Estimar el esfuerzo de cada User Story.
             <li>Se regresa al paso `i` para la misma User Story.</li>
         </ol>
     </li>
-</ul>
+</ol>
 
 ![Tabla para asignar User Stories](https://github.com/impulse-semestrei/IMPULSE/blob/master/Gu%C3%ADas/Asignar%20Agile%20Points/User%20stories.png)
