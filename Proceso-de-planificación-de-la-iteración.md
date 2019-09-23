@@ -6,8 +6,8 @@
 
 # Criterios de entrada
 * Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
-* Materiales presentes: Pizarron, plumones, post-it<br>
-* work item stack priorizada<br>
+* Materiales presentes: Pizarrón, plumones, post-it<br>
+* Work item stack priorizada<br>
 
 # Tabla de especificación
 <table>
@@ -27,7 +27,7 @@
     <tbody>
         <tr>
             <td>
-                1.- Seleccion
+                1.- Selección
             </td>
             <td>
                 <ul>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
           <td>
-                2.- Analisis
+                2.- Análisis
             </td>
             <td>
                 <ul>
