@@ -1,5 +1,5 @@
 # Guia para agregar US a lista
-Guia para manetener cambios de US al corriente con todo el proyecto.
+Guia para agregar nuevos items a la lista de US.
 ## Requisitos
 ### **Archivo de administracion de US**
 ## Pasos
