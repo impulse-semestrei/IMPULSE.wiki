@@ -56,7 +56,7 @@
                 </ul>
             </td>
             <td>
-                Vacío
+                <li> RM SP 1.3 </li>
             </td>
         </tr>
         <tr>
@@ -81,6 +81,8 @@
             <td>
                 <ul>
                     <li> RM SP 1.3 </li>
+                    <li> RM SP 1.4 </li>
+                    <li> CM SP 1.3 </li>
                 </ul>
             </td>
         </tr>
