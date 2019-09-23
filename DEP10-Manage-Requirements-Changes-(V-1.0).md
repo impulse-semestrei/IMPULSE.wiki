@@ -82,7 +82,6 @@
             <td>
                 <ul>
                     <li> RM SP 1.3 </li>
-                    
                 </ul>
             </td>
         </tr>
