@@ -4,6 +4,7 @@
 
 
 # Criterios de entrada
+*Fin de iteración
 *Procesos de revisión.
 *Producto terminado
 *2 Compañeros que no hayan tenido participación
