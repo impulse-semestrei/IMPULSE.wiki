@@ -65,15 +65,14 @@
             </td>
             <td>
                 <ul>
-                    <li>Aceptar o rechazar cambio</li>
-                    <li>
                     <li>Verificar impacto de cambio (<a href="#">guia para calcular impacto de cambio</a>)</li>
-                    <li> Notificarle a el cliente sobre el impacto y la proirizacion que se le quiere dar a dicho cambio</li>
+                         <li> Notificarle impacto a involucrados y la proirizacion que se le quiere dar a dicho cambio</li>
+                    <li>Aceptar o rechazar cambio</li>
                          Si es aceptado(<a href="#">guia para aceptar cambios</a>):
                          <ul>
                               <li>Actualizar traceability matrix (<a href="#">seguir guia de trazabilidad</a>)</li>
                               <li>Actualizar lista de US (<a href="#">seguir proceso de CMS</a>)</li>
-                               <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de </a>)</li>
+                               <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de trabajo </a>)</li>
                                <li>Actualizar log de cambios (<a href="#">seguir guia de cambios</a>)</li>
                                <li>Actualizar baseline (<a href="#">seguir guia de baseline</a>)</li>                             
                          </ul>
@@ -82,8 +81,8 @@
             </td>
             <td>
                 <ul>
-                    <li> CM SP 1.2 </li>
-                    <li> CM SP 2.1 </li>
+                    <li> RM SP 1.3 </li>
+                    
                 </ul>
             </td>
         </tr>
