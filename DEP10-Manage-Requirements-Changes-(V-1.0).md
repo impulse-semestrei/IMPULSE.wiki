@@ -69,7 +69,7 @@
                          Si es aceptado(<a href="#">guia para aceptar cambios</a>):
                          <ul>
                              <li>Proirizacion que se le quiere dar a dicho cambio</li>
-                              <li>Actualizar traceability matrix (<a href="#">seguir guia de trazabilidad</a>)</li>
+                              <li>Actualizar traceability matrix (<a href="#">seguir guia de cambios de US</a>)</li>
                               <li>Actualizar lista de US (<a href="#">seguir guia de llenado de lista</a>)</li>
                                <li>Actualizar log de cambios (<a href="#">seguir guia de cambios de US</a>)</li>
                                <li>Actualizar plan de trabajo (<a href="#">seguir proceso para actualizar plan de trabajo </a>)</li>
