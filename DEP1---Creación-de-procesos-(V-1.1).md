@@ -115,20 +115,7 @@
         </tr>
         <tr>
             <td>
-                7.- Definir plan de revisión de ejecución
-            </td>
-            <td>
-                <ul>
-                    <li>Definir puntos y criterios de verificación intermedia</li>
-                </ul>
-            </td>
-            <td>
-                Pendiente
-            </td>
-        </tr>
-        <tr>
-            <td>
-                8.- Subir a la wiki
+                7.- Subir a la wiki
             </td>
             <td>
                 <ul>
