@@ -7,7 +7,7 @@ Estimar el esfuerzo de cada User Story.
 
 # Actividades sugeridas
 <ul>
-    <li>Crear una tabla en la que los encabezados sean los primeros seis numeros de la serie de Fibonacci.</li>
+    <li>Crear una tabla en la que los encabezados sean los primeros seis numeros de la serie de Fibonacci. (Ejemplo en imagen anexa)</li>
     <li>Repartir la misma cantidad de User Stories entre todos los miembros del equipo.</li>
     <li>Cada miembro acomoda en la tabla las User Stories, en la columna que considere adecuada.</li>
     <li>
