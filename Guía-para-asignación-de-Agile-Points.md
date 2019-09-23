@@ -19,6 +19,6 @@ Estimar el esfuerzo de cada User Story.
             <li>Se regresa al paso `i` para la misma User Story.</li>
         </ol>
     </li>
-
 </ul>
+
 ![Tabla para asignar User Stories](https://github.com/impulse-semestrei/IMPULSE/blob/master/Gu%C3%ADas/Asignar%20Agile%20Points/User%20stories.png)
