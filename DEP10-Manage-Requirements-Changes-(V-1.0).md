@@ -70,7 +70,7 @@
                          <ul>
                              <li>Proirizacion que se le quiere dar a dicho cambio</li>
                               <li>Actualizar traceability matrix (<a href="#">seguir guia de cambios de US</a>)</li>
-                              <li>Actualizar lista de US (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guia-para-agregar-US">seguir guia de llenado de lista</a>)</li>
+                              <li>Actualizar lista de US (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guia-para-agregar-US">Seguir guia para agregar US a lista</a>)</li>
                                <li>Actualizar log de cambios (<a href="#">seguir guia de cambios de US</a>)</li>
                                <li>Actualizar plan de trabajo (<a href="#">seguir proceso para actualizar plan de trabajo </a>)</li>
                                <li>Actualizar baseline (<a href="#">seguir proceso de cambio de baseline</a>)</li>                             
