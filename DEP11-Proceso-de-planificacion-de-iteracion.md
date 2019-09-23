@@ -65,7 +65,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar la sensatez del plan(sanity check)</li>
+                    <li>Revisar la sensatez del plan(Sanity check)</li>
                     <li>Compromiso del equipo</li>
                 </ul>
             </td>
