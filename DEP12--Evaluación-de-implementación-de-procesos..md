@@ -1,5 +1,5 @@
 # Propósito
-* Verificar la implementación de los procesos para que los lineamientos del WoW se cumplan.
+* Verificar la implementación de los procesos para que los lineamientos del WoW se cumplan en los procesos y productos.
 
 
 
