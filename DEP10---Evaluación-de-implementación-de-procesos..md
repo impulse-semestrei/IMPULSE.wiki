@@ -1,0 +1,81 @@
+# Propósito
+* Verificar la implementación de los procesos para que los lineamientos del WoW se cumplan.
+
+
+
+# Criterios de entrada
+*Procesos de revisión.
+*Producto terminado
+*2 Compañeros que no hayan tenido participación
+*1 compañero que haya participado
+
+# Tabla de especificación
+<table>
+    <thead>
+        <tr>
+            <td>
+                <h3>Fase</h3>
+            </td>
+            <td>
+                <h3>Pasos</h3>
+            </td>
+            <td>
+                <h3>P.A</h3>
+            </td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                1.- Seleccionar procesos y productos a evaluar.
+            </td>
+            <td>
+                <ul>
+                    <li>Comprender los procesos utilizados</li>
+                    <li>Comprender el producto terminado</li>
+                </ul>
+            </td>
+            <td>
+                PPQA 1.1 y 1.2
+            </td>
+        </tr>
+        <tr>
+            <td>
+                2.- Análisis del proceso y del producto.
+            </td>
+            <td>
+                <ul>
+                    <li>Recuperar los detalles y los pasos de los procesos y del producto </li>
+                    <li>Verificación de los pasos mediante checklist entre las 3 personas involucradas en en este proceso.</li>
+                    <li>Anotar inconformidades (si aplica), dar razones.</li>
+                </ul>
+            </td>
+            <td>
+                PPQA 1.1 1.2 2.1 2.2
+            </td>
+        </tr>
+        <tr>
+            <td>
+                3.- Feedback
+            </td>
+            <td>
+                <ul>
+                    <li>Resolver discordancia
+                        <ul>
+                        <li>Corregir la discordancia</li>
+                        <li> cambiar descripción/estándares</li>
+                        <li>Anotar exención </li>
+                        </ul>
+                   </li>
+                    
+                </ul>
+            </td>
+            <td>
+                PPQA 2.1 3.3
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+# Resultado
+* Informe de evaluación
