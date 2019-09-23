@@ -4,12 +4,13 @@
 
 
 # Criterios de entrada
-* Documento de requisitos actual
+* Lista requisitos actual
 * Petición de cambio de requerimientos <a href="https://github.com/impulse-semestrei/Rescate/wiki/Gu%C3%ADa-para-petici%C3%B3n-de-cambio-de-requisito">(link a guía)</a>
 * Mayoría del equipo presente
-* Work item list actual
 * Plan de trabajo actual
-* Bitácora de trabajo actual.
+* Bitácora de cambios.
+* Matriz de trazabilidad
+
 
 
 
@@ -66,14 +67,15 @@
                 <ul>
                     <li>Aceptar o rechazar cambio</li>
                     <li>
-                         Si es aceptado:
+                    <li>Verificar impacto de cambio (<a href="#">guia para calcular impacto de cambio</a>)</li>
+                    <li> Notificarle a el cliente sobre el impacto y la proirizacion que se le quiere dar a dicho cambio</li>
+                         Si es aceptado(<a href="#">guia para aceptar cambios</a>):
                          <ul>
-                              <li>Actualizar el nombre del requisito en la traceability matrix (<a href="#">seguir proceso 
-                                  de CMS</a>)</li>
-                              <li>Borrar tasks del requisito de la traceability matrix</li> 
-                              <li>Eliminar US de la lista de US (<a href="#">seguir proceso de CMS</a>)</li>
-                              <li>Eliminar US del Work Item Stack</li> 
-                              <li>Ejecutar proceso de planeación con la US (<a href="#">link al proceso</a>)</li>
+                              <li>Actualizar traceability matrix (<a href="#">seguir guia de trazabilidad</a>)</li>
+                              <li>Actualizar lista de US (<a href="#">seguir proceso de CMS</a>)</li>
+                               <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de </a>)</li>
+                               <li>Actualizar log de cambios (<a href="#">seguir guia de cambios</a>)</li>
+                               <li>Actualizar baseline (<a href="#">seguir guia de baseline</a>)</li>                             
                          </ul>
                     </li>
                 </ul>
@@ -89,7 +91,7 @@
 </table>
 
 # Resultado
-* Lista de User Stories actualizado
-* Work item stack actualizada
+* Lista requisitos actual actualizado
 * Bitácora actualizada
 * Matriz de trazabilidad
+*Log de cambios actualizado
