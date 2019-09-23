@@ -68,11 +68,11 @@
                     <li>Aceptar o rechazar cambio</li>
                          Si es aceptado(<a href="#">guia para aceptar cambios</a>):
                          <ul>
-                             <li> Notificarle impacto a involucrados y la proirizacion que se le quiere dar a dicho cambio</li>
+                             <li>Proirizacion que se le quiere dar a dicho cambio</li>
                               <li>Actualizar traceability matrix (<a href="#">seguir guia de trazabilidad</a>)</li>
                               <li>Actualizar lista de US (<a href="#">seguir proceso de CMS</a>)</li>
-                               <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de trabajo </a>)</li>
                                <li>Actualizar log de cambios (<a href="#">seguir guia de cambios</a>)</li>
+                               <li>Actualizar plan de trabajo (<a href="#">seguir guia para actualizar plan de trabajo </a>)</li>
                                <li>Actualizar baseline (<a href="#">seguir guia de baseline</a>)</li>                             
                          </ul>
                     </li>
@@ -89,6 +89,7 @@
 
 # Resultado
 * Lista requisitos actual actualizado
-* Bitácora actualizada
-* Matriz de trazabilidad
-*Log de cambios actualizado
+* Bitácora de cambios actualizada
+* Matriz de trazabilidad actualizada 
+* Plan de trabajo actualizado
+* Baseline actualizada
