@@ -67,7 +67,7 @@
                 </ul>
             </td>
             <td>
-                PP 2.4<br>
+                PP 2.4<br><br>
                 VAL
             </td>
         </tr>
