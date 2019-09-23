@@ -91,7 +91,7 @@
 </table>
 
 # Resultado
-* Lista requisitos actual actualizado
+* Lista requisitos actualizado
 * Bitácora de cambios actualizada
 * Matriz de trazabilidad actualizada 
 * Plan de trabajo actualizado
