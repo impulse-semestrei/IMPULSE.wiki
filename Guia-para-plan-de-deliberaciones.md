@@ -14,5 +14,27 @@ Se va abrir una ventana para seleccionar origen de datos, donde aquí se pondrá
 
 ![](https://github.com/impulse-semestrei/Documentos/blob/master/Guías/Gantt/gantt_ventana.png)
 
+<br>
 
+Aparecerá la ventana Modificar serie, en Valores de la serie haz clic en el botón que tiene una flecha hacia arriba, para seleccionar los datos.
+<br>
+Selecciona todas las fechas de inicio de las actividades y pulsa Enter y a continuación Aceptar.
+<br>
 
+Por lo tanto, ya tenemos las fechas de inicio, ahora se incluirá una duración.
+<br>
+En la ventana Seleccionar datos de origen, hacemos de nuevo clic en el botón Agregar de la parte izquierda, para incluir una nueva serie.<bbr>
+
+En valores de la serie, seleccionamos la duración de las actividades, pulsamos Enter y aceptamos.<br>
+
+Modificaremos las etiquetas de la Serie2. En el recuadro derecho, Etiquetas del eje horizontal, haz clic en Editar para modificar los nombres que aparecen por defecto. Aparecerá la ventana Rótulos del eje, seleccionamos los nombres de todas las actividades y aceptamos.
+<br>
+
+## 3.- Terminando el Gantt
+<br>
+La primera serie de datos, barras azules, sólo nos sirve para posicionar correctamente el inicio de cada una de las actividades, por lo que vamos a ocultarlas:
+<br>
+Colócate con el ratón sobre cualquiera de las barras azules y haz clic con el botón derecho del ratón. Selecciona Dar formato a serie de datos.
+<br>
+En Formato de serie de datos, vamos a las opciones de relleno y seleccionamos Sin relleno.
+<br>
