@@ -4,7 +4,7 @@
 * Poder recuperar versiones anteriores
 
 # Criterios de entrada
-* Solicitud de cambio (guía para hacer pull requests)
+* Solicitud de cambio (<a href="">guía para hacer pull requests</a>)
 * Disponibilidad de todos los miembros del CCB
 
 # Tabla de especificación
@@ -68,8 +68,8 @@
             <td>4.- Rezalizar el cambio</td>
             <td>
                 <ul>
-                    <li>Integrar cambios con la línea base (link a </li>
-                    <li>Hacer pruebas necesarias</li>
+                    <li>Integrar cambios con la línea base (<a href="">link?</a>) </li>
+                    <li>Hacer pruebas necesarias (<a href="">pruebas en ambiente de producción</a>)</li>
                 </ul>
             </td>
             <td>
