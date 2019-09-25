@@ -4,7 +4,7 @@
 * Poder recuperar versiones anteriores
 
 # Criterios de entrada
-* Solicitud de cambio (<a href="">guía para hacer pull requests</a>)
+* Solicitud de cambio
 * Disponibilidad de todos los miembros del CCB
 
 # Tabla de especificación
@@ -29,6 +29,7 @@
             </td>
             <td>
                 <ul>
+                     <li>Revisar que la solicitud de cambio tenga los datos adecuados (<a href="">guía para hacer pull requests</a>)</li>
                      <li>Obtener lista de cambios a realizar</li>
                         <li>
                             Por cada elemento de la lista:
