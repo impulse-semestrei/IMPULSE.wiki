@@ -36,5 +36,6 @@ La primera serie de datos, barras azules, sólo nos sirve para posicionar correc
 <br>
 Colócate con el ratón sobre cualquiera de las barras azules y haz clic con el botón derecho del ratón. Selecciona Dar formato a serie de datos.
 <br>
+<br>
 En Formato de serie de datos, vamos a las opciones de relleno y seleccionamos Sin relleno.
 <br>
