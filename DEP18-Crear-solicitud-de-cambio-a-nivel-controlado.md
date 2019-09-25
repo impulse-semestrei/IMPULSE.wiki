@@ -1,10 +1,10 @@
 ﻿# Propósito
-* Aquí va el propósito del proceso
-
-# Criterios de entrada
 * Presentar cambios potenciales al nivel controlado
 * Facilitar la integración de cambios
 * Controlar la integridad de funcionalidades al ambiente de pruebas
+
+# Criterios de entrada
+* Conjunto de cambios para nivel dinámico
 
 # Tabla de especificación
 <table>
