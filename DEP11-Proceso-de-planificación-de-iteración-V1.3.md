@@ -27,8 +27,9 @@
     </thead>
     <tbody>
        <tr>
-         <td>1,-Organizacion de equipo</td>
+         <td>1.-Organizacion de equipo</td>
           <td><ul>Asignar roles a miembros de equipo(seguir guia de asignacion de roles)</td></ul>
+          <td></td>
         </tr>
         <tr>
             <td>
