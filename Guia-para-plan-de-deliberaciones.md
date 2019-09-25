@@ -34,8 +34,8 @@ Modificaremos las etiquetas de la Serie2. En el recuadro derecho, Etiquetas del 
 <br>
 La primera serie de datos, barras azules, sólo nos sirve para posicionar correctamente el inicio de cada una de las actividades, por lo que vamos a ocultarlas:
 <br>
-Colócate con el ratón sobre cualquiera de las barras azules y haz clic con el botón derecho del ratón. Selecciona Dar formato a serie de datos.
 <br>
+Colócate con el ratón sobre cualquiera de las barras azules y haz clic con el botón derecho del ratón. Selecciona Dar formato a serie de datos.
 <br>
 En Formato de serie de datos, vamos a las opciones de relleno y seleccionamos Sin relleno.
 <br>
