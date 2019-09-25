@@ -29,11 +29,16 @@
             </td>
             <td>
                 <ul>
-                    <li>Ver cambios a realizar</li>
-                    <li>Comprobar que hayan sido probados y aprobados</li>
-                    <li>Revisar que las dependencias entre cambios se hayan resuelto adecuadamente</li>
-                    <li>Comprobar los resultados de las pruebas de integración</li>
-                    <li>Revisar cambios con los stakeholders relevantes si es necesario</li>
+                     <li>Obtener lista de cambios a realizar</li>
+                        <li>
+                            Por cada elemento de la lista:
+                            <ul>
+                                <li>Comprobar que haya sido probados y aprobados</li>
+                                <li>Revisar que las dependencias entre cambios se hayan resuelto adecuadamente</li>
+                            </ul>
+                        </li>
+                        <li>Comprobar los resultados de las pruebas de integración</li>
+                        <li>Revisar cambios con los stakeholders relevantes si es necesario</li>
                 </ul>
             </td>
             <td>
