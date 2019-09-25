@@ -53,7 +53,6 @@
                 </ul>
             </td>
             <td>
-                <li> RM SP 1.4 </li>
                  <li>PP SP 2.4 </li>
             </td>
         </tr>
