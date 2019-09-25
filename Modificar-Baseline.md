@@ -30,6 +30,7 @@
             <td>
                 <ul>
                     <li>Ver cambios a realizar</li>
+                    <li>Comprobar que hayan sido probados y aprobados</li>
                     <li>Revisar que las dependencias entre cambios se hayan resuelto adecuadamente</li>
                     <li>Comprobar los resultados de las pruebas de integración</li>
                     <li>Revisar cambios con los stakeholders relevantes si es necesario</li>
