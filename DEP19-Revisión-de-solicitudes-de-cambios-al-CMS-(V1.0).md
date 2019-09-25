@@ -44,7 +44,7 @@
             <td>
                 <ul>
                     <li>Revisar impacto del cambio</li>
-                    <li>Si es necesario (si surgió algún problema), terminar el proceso y documentar las razones de rechazo en la solicitud de cambio</li>
+                    <li>Si es necesario, terminar el proceso y documentar las razones de rechazo en la solicitud de cambio</li>
                 </ul>
             </td>
             <td>
