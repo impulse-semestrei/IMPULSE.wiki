@@ -58,6 +58,7 @@
                     <li>Integrar los cambios con el resto de los elementos del nivel de control correspondiente</li>
                 </ul>
             </td>
+            <td>CM2.1</td>
         </tr>
     </tbody>
 </table>
