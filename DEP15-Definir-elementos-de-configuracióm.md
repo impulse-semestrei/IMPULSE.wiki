@@ -27,8 +27,10 @@
                 1.- Evaluar criterios
             </td>
             <td>
-                * Repasar cada criterio (link)
-                * Evaluar si cumple con los criterios
+                <ul>
+                    <li>Repasar cada criterio (link)</li>
+                    <li>Evaluar si cumple con los criterios</li>
+                </ul>
             </td>
             <td>
                 C.M. 1.1
@@ -39,7 +41,8 @@
                 2.- Añadir información
             </td>
             <td>
-                Agregar en un lugar visible de la documentación los siguientes datos de información:
+                <ul>
+                <li>Agregar en un lugar visible de la documentación los siguientes datos de información:</li>
                 <ul>
                     <li>ID</li>
                     <li>Tipo de documento</li>
@@ -47,6 +50,7 @@
                     <li>Descripción: Características, lenguajes y features</li>
                     <li>Autor</li>
                     <li>Tipo de archivo</li>
+                </ul>
                 </ul>
             </td>
             <td>
@@ -58,9 +62,11 @@
                 3.- Actualizar lista
             </td>
             <td>
-                * Agregar Elemento de Configuración a la lista
-                * Especificar relaciones con otros Elementos de Configuración
-                * Modificar Elementos de Configuración afectados (si aplica)
+                <ul>
+                    <li>Agregar Elemento de Configuración a la lista</li>
+                    <li>Especificar relaciones con otros Elementos de Configuración</li>
+                    <li>Modificar Elementos de Configuración afectados (si aplica)</li>
+                </ul>
             </td>
             <td>
                 C.M. 1.1
