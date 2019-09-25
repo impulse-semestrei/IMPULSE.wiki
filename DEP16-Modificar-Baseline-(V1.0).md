@@ -60,7 +60,7 @@
             <td>
                     <ul>
                         <li>Votar el cambio</li>
-                        <li>Si la votación fue unánime, el cambio se aprueba</li>
+                        <li>Si la votación fue unánime, el cambio se aprueba. De lo contrario, se documenta en la solicitud de cambio las razones por las que los cambios se rechazaron y se cambia el status de la solicitud (el cambio de status solo se realiza en este paso si se rechazaron los cambios)</li>
                     </ul>
             </td>
             <td>CM1.3</td>
@@ -69,7 +69,8 @@
             <td>4.- Rezalizar el cambio</td>
             <td>
                 <ul>
-                    <li>Integrar cambios con la línea base (<a href="">link?</a>) </li>
+                    <li>Integrar cambios con la línea base (<a href="">link?</a>)</li>
+                    <li>Cambiar el status de la solicitud de cambio</li>
                     <li>Hacer pruebas necesarias (<a href="">pruebas en ambiente de producción</a>)</li>
                 </ul>
             </td>
