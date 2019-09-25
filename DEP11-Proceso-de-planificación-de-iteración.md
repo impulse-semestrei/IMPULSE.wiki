@@ -33,7 +33,7 @@
             <td>
                 <ul>
                     <li>Planear disponibilidad de equipo</li>
-                    <li>Seleccionar items de trabajo de acuerdo a su prioridad</li>
+                    <li>Seleccionar item de trabajo de acuerdo a su prioridad</li>
                      <li>Obtener detalles del item</li>
                 </ul>
             </td>
@@ -47,11 +47,9 @@
             </td>
             <td>
                 <ul>
-                    <li>Modelas una solución potencial</li>
                     <li>Despomponer el item en tareas</li>
-                    <li>Mapear items a US</li>
-                    <li>Enrolar tareas</li>
                     <li>Actualizar estimación de iteración</li>
+                    <li>Regresar a paso 2 de fase de seleccion</li>
                 </ul>
             </td>
             <td>
