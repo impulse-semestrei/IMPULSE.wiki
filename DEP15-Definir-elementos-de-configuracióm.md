@@ -28,7 +28,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Repasar cada criterio ([link](https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-criterios-de-Elementos-de-Configuraci%C3%B3n))</li>
+                    <li>Repasar cada criterio ( [link](https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-criterios-de-Elementos-de-Configuraci%C3%B3n) )</li>
                     <li>Evaluar si cumple con los criterios</li>
                 </ul>
             </td>
