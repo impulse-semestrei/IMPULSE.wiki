@@ -8,7 +8,7 @@
 * Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
 * Materiales presentes: Pizarron, plumones, post-it<br>
 * Work item stack priorizada<br>
-* Matriz de trazabilidad
+
 
 # Tabla de especificación
 <table>
@@ -49,7 +49,7 @@
                 <ul>
                     <li>Despomponer el item en tareas</li>
                     <li>Actualizar estimación de iteración</li>
-                    <li>Regresar a paso 2 de fase de seleccion</li>
+                    <li>Regresar a paso 2 de fase de seleccion(si aplica)</li>
                 </ul>
             </td>
             <td>
@@ -78,3 +78,5 @@
 # Resultado
 * Work item stack actualizado
 * Plan del proyecto actualizado
+* Estimacion actualizada
+*
