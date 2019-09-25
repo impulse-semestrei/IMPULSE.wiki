@@ -79,4 +79,3 @@
 * Work item stack actualizado
 * Plan del proyecto actualizado
 * Estimacion actualizada
-*
