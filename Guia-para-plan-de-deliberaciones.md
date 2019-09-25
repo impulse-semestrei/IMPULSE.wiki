@@ -36,6 +36,11 @@ La primera serie de datos, barras azules, sólo nos sirve para posicionar correc
 <br>
 <br>
 Colócate con el ratón sobre cualquiera de las barras azules y haz clic con el botón derecho del ratón. Selecciona Dar formato a serie de datos.
-<br>
 En Formato de serie de datos, vamos a las opciones de relleno y seleccionamos Sin relleno.
 <br>
+<br>
+A continuación, vamos a ordenar correctamente todas las actividades, para ello:
+<br>
+<br>
+Colócate en el eje vertical, haz clic con el botón derecho y selecciona Dar formato al eje.
+En opciones del eje, haz clic en la casilla Categorías en orden inverso.
