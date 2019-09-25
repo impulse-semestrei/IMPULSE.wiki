@@ -5,7 +5,7 @@
 
 # Criterios de entrada
 * Solicitud de cambio (guía para hacer pull requests)
-* Disponibilidad de todos los miembros del CCB.
+* Disponibilidad de todos los miembros del CCB
 
 # Tabla de especificación
 <table>
