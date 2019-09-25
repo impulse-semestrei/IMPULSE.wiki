@@ -26,13 +26,21 @@
         </tr>
     </thead>
     <tbody>
+       <tr>
+         <td>1,-Organizacion de equipo</td>
+          <td><ul>Asignar roles a miembros de equipo(seguir guia de asignacion de roles)</td></ul>
+
+
+
+
+        </tr>
         <tr>
             <td>
-                1.- Seleccion
+                2.- Seleccion
             </td>
             <td>
                 <ul>
-                    <li>Planear disponibilidad de equipo</li>
+                    <li>Asignar roles de junta de iteracion</li>
                     <li>Seleccionar item de trabajo de acuerdo a su prioridad</li>
                      <li>Obtener detalles del item</li>
                 </ul>
@@ -47,7 +55,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Despomponer el item en tareas</li>
+                    <li>Descomponer el item en tareas</li>
                     <li>Actualizar estimación de iteración</li>
                     <li>Regresar a paso 2 de fase de seleccion(si aplica)</li>
                 </ul>
