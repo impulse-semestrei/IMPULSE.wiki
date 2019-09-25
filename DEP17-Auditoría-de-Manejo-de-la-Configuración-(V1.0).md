@@ -45,6 +45,11 @@
             <td>
                 <ul>
                     <li>Por cada elemento de configuración: </li>
+                        <ul>
+                            <li>Dependencias entre los productos de trabajo dentro de los elementos de configuración</li>
+                            <li>Formato (<a href="#">guía</a>)</li>
+                            <li>Nivel de control</li>
+                        </ul>
                 </ul>
             </td>
             <td>
@@ -53,11 +58,11 @@
         </tr>
         <tr>
             <td>
-                3.- 
+                3.- Registro de los resultados
             </td>
             <td>
                 <ul>
-                    <li></li>
+                    <li>Documentar los resultados de la evaluación</li>
                 </ul>
             </td>
             <td>
@@ -66,11 +71,11 @@
         </tr>
         <tr>
             <td>
-                4.- 
+                4.- Muestreo de productos de proceso
             </td>
             <td>
                 <ul>
-                    <li></li>
+                    <li>Elegir una muestra representativa de los elementos de configuración de acuerdo a la <a href="#">guía</a></li>
                 </ul>
             </td>
             <td>
@@ -79,11 +84,16 @@
         </tr>
         <tr>
             <td>
-                5.- 
+                5.- Evaluación
             </td>
             <td>
                 <ul>
-                    <li></li>
+                    <li>Por cada elemento de los elementos de configuración evaluar: </li>
+                        <ul>
+                            <li>Formato</li>
+                            <li>Contenido</li>
+                            <li>Seguimiento</li>
+                        </ul>
                 </ul>
             </td>
             <td>
@@ -92,11 +102,11 @@
         </tr>
         <tr>
             <td>
-                6.- 
+                6.- Registro de los resultados
             </td>
             <td>
                 <ul>
-                    <li></li>
+                    <li>Documentar los resultados de la evaluación</li>
                 </ul>
             </td>
             <td>
