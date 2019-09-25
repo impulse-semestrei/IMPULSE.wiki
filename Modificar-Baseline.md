@@ -52,12 +52,10 @@
         <tr>
             <td>3.- Aceptación</td>
             <td>
-                <tr>
                     <ul>
                         <li>Votar el cambio</li>
                         <li>Si la votación fue unánime, el cambio se aprueba</li>
                     </ul>
-                </tr>
             </td>
             <td>CM1.3</td>
         </tr>
