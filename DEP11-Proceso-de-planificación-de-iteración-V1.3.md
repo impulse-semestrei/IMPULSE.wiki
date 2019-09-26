@@ -53,6 +53,7 @@
                 <ul>
                     <li>Descomponer el item en tareas</li>
                     <li>Actualizar estimación de iteración</li>
+                    <li> Actualizar estimacion de plan de proyecto</li>
                     <li>Regresar a fase de seleccion (si aplica)</li>
                 </ul>
             </td>
