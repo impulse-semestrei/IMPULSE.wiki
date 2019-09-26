@@ -2,7 +2,7 @@
 * Crear un plan de trabajo para llegar a un objetivo.
 
 # Criterios de entrada
-* Objetivo SMART
+* Objetivo SMART <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-hacer-un-Objetivo-SMART">(consultar guía)</a>
 
 # Tabla de especificación
 <table>
