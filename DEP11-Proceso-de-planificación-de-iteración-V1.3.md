@@ -37,7 +37,6 @@
             </td>
             <td>
                 <ul>
-                   
                     <li>Seleccionar item de trabajo de acuerdo a su prioridad</li>
                      <li>Obtener detalles del item</li>
                 </ul>
