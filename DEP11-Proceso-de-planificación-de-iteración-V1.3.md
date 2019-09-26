@@ -51,7 +51,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Descomponer el item en tareas</li>
+                    <li>Descomponer el item en tareas(seguir guia de descomposicion de US)</li>
                     <li>Actualizar estimación de iteración(seguir guia)</li>
                     <li>Regresar a fase de seleccion (si aplica)</li>
                 </ul>
@@ -80,5 +80,4 @@
 
 # Resultado
 * Work item stack actualizado
-* Plan del proyecto actualizado
 * Estimacion actualizada
