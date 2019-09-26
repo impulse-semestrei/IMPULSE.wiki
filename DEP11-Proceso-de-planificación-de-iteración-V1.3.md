@@ -53,7 +53,7 @@
                 <ul>
                     <li>Descomponer el item en tareas</li>
                     <li>Actualizar estimación de iteración</li>
-                    <li>Regresar a paso 2 de fase de seleccion(si aplica)</li>
+                    <li>Regresar a fase de seleccion (si aplica)</li>
                 </ul>
             </td>
             <td>
