@@ -52,7 +52,7 @@
             <td>
                 <ul>
                     <li>Descomponer el item en tareas(<a href="https://docs.google.com/document/d/1h_i7Tk57bqm3ip6-Wlc3r1hmk7yFUOk1sGof8RmZcJU/edit#"> seguir guia de descomposicion de tareas)</li>
-                    <li>Actualizar estimación de iteración(seguir guia)</li>
+                    <li>Actualizar estimación de iteración(<a href="https://docs.google.com/document/d/16wyCLcEgzRyn8A3T-pW03iQe1lVO7H9F3ioIgnYk6ts/edit">seguir guia para estimacion de iteracion)</li>
                     <li>Regresar a fase de seleccion (si aplica)</li>
                 </ul>
             </td>
