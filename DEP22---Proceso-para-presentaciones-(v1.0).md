@@ -66,7 +66,7 @@ Recomendación: 2 per.</li>
             <td>
                 <ul>
                     <li>Construir un esqueleto de los temas que se necesitan cubrir.</li>
-                    <li>Adaptar el esqueleto al //template de presentaciones//.</li>
+                    <li>Adaptar el esqueleto al <a href="https://docs.google.com/presentation/d/1wXDh5D8PlqSOzCo0uE3TzfrmAkrU3UQM4zENfyubYuA/edit?usp=sharing">template de presentaciones</a>.</li>
                     <li>Llenar con contenido.</li>
                     <li>Considerar la //lista de retroalimentación// de presentaciones pasadas.</li>
                 </ul>
