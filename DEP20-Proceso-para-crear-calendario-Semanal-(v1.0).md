@@ -57,7 +57,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Contactar a Pablo Prado y Cari y verificar su disponibilidad durante la siguiente semana</li>
+                    <li>Contactar a Pablo Prado y Kari y verificar su disponibilidad durante la siguiente semana</li>
                     <li>Agendar la visita de los micro consultores dentro del calendario</li>
                 </ul>
             </td>
@@ -85,7 +85,7 @@
             </td>
             <td>
                 <ul>
-                    <liHablar con Lalo acerca de su disponibilidad de la próxima semana</li>
+                    <li>Hablar con Lalo acerca de su disponibilidad de la próxima semana</li>
                     <li>Agendar dentro del calendario la junta de PMs</li>
                 </ul>
             </td>
