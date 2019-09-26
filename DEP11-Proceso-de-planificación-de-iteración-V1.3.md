@@ -28,7 +28,7 @@
     <tbody>
        <tr>
          <td>1.-Organizacion de equipo</td>
-          <td><ul>#Asignar roles a miembros de equipo(<a href="https://docs.google.com/document/d/15-W1rKXgf5Nmqb3bGTwq01VGUi8LUawa30bHA2aIjyE/edit?usp=sharing">seguir guia para asignar roles</a>)</td></ul>
+          <td><ul><li>Asignar roles a miembros de equipo(<a href="https://docs.google.com/document/d/15-W1rKXgf5Nmqb3bGTwq01VGUi8LUawa30bHA2aIjyE/edit?usp=sharing">seguir guia para asignar roles</a>)</td></li></ul>
           <td></td>
         </tr>
         <tr>
@@ -37,7 +37,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Asignar roles de junta de iteracion</li>
+                   
                     <li>Seleccionar item de trabajo de acuerdo a su prioridad</li>
                      <li>Obtener detalles del item</li>
                 </ul>
