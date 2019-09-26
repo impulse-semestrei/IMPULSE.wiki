@@ -6,6 +6,7 @@
 - To-Do List<br>
 - Bitácora de Proyectos<br>
 - Conocimiento del Estado de Proyecto<br>
+- PM presentes<br>
 - Template para Minuta<br>
 
 # Tabla de especificación
