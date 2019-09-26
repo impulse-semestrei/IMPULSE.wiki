@@ -31,7 +31,7 @@
 ¿Para quién es la presentación?
 ¿A quiénes les interesa la presentación?
 </li>
-                    <li>Definir horario de la presentación para invitar. Considerar que tal vez se necesite cambiar, a disponibilidad de la audiencia necesaria.</li>
+                    <li>Definir horario de la presentación para invitar. Procurar mandar invitaciones por lo menos 3 días hábiles antes. Idealmente una semana antes. Considerar que tal vez se necesite cambiar, a disponibilidad de la audiencia necesaria.</li>
                     <li>PM’s invitan a Asesores interesados.</li>
                     <li>PO’s invitan a Socios Formadores interesados.</li>
                     <li>Realizar cambios al horario si es necesario.</li>
@@ -68,7 +68,7 @@ Recomendación: 2 per.</li>
                     <li>Construir un esqueleto de los temas que se necesitan cubrir.</li>
                     <li>Adaptar el esqueleto al <a href="https://docs.google.com/presentation/d/1wXDh5D8PlqSOzCo0uE3TzfrmAkrU3UQM4zENfyubYuA/edit?usp=sharing">template de presentaciones</a>.</li>
                     <li>Llenar con contenido.</li>
-                    <li>Considerar la //lista de retroalimentación// de presentaciones pasadas.</li>
+                    <li>Considerar la <a href="https://docs.google.com/document/d/1ZpS1QxDILCYvAsb7WMwNPiNQ-0ISgVKk7Vfu9vdmZX8/edit?usp=sharing">lista de retroalimentación</a> de presentaciones pasadas.</li>
                 </ul>
             </td>
             <td>
