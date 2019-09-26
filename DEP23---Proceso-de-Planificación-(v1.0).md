@@ -39,7 +39,7 @@
             </td>
             <td>
                 <ul>
-                    <li>//Crear un WBS// con las áreas de primer nivel necesarias para cubrir el alcance.</li>
+                    <li><a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-realizar-un-WBS">Crear un WBS</a> con las áreas de primer nivel necesarias para cubrir el alcance.</li>
                     <li>Definir las tareas para cada una de las áreas.</li>
                 </ul>
             </td>
