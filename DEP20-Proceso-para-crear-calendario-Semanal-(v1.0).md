@@ -71,7 +71,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Garantizar que el departamento esté de acuerdo con los horarios de trabajo y se</li>
+                    <li>Garantizar que el departamento esté de acuerdo con los horarios de trabajo y se comprometa con el horario</li>
                     <li>Hacer cambios de ser necesario.</li>
                 </ul>
             </td>
