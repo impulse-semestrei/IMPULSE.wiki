@@ -39,7 +39,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                OPF (1.1)
             </td>
         </tr>
         <tr>
@@ -53,7 +53,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                N/A
             </td>
         </tr>
         <tr>
@@ -81,7 +81,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                OPD (1.3)
             </td>
         </tr>
         <tr>
@@ -96,7 +96,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                OPD (1.3)
             </td>
         </tr>
         <tr>
@@ -110,7 +110,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                OPD (1.1)
             </td>
         </tr>
         <tr>
@@ -125,7 +125,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                OPF (2.1)
             </td>
         </tr>
     </tbody>
