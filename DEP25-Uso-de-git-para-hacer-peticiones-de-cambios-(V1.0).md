@@ -3,7 +3,7 @@
 * Lograr trazabilidad entre los cambios
 * Mejorar la integración de código
 # Criterios de entrada
-* Artefactos a guardar digitalizados y en el formato correcto (<a href="">ver guía de formatos</a>)>.
+* Artefactos a guardar digitalizados y en el formato correcto (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-de-formatos">ver guía de formatos</a>).
 * Repositorio clonado y actualizado
 
 # Tabla de especificación
