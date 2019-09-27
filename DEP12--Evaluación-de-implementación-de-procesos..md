@@ -4,11 +4,12 @@
 
 
 # Criterios de entrada
-*Fin de iteración
-*Procesos de revisión.
-*Producto terminado
-*2 Compañeros que no hayan tenido participación
-*1 compañero que haya participado
+* Fin de iteración
+* Procesos de revisión.
+* Producto terminado
+* 2 Compañeros que no hayan tenido participación
+* 1 compañero que haya participado
+* Plantilla de Informe de Evaluación disponible
 
 # Tabla de especificación
 <table>
@@ -37,7 +38,7 @@
                 </ul>
             </td>
             <td>
-                PPQA 1.1 y 1.2
+                PPQA 1.1, PPQA 1.2
             </td>
         </tr>
         <tr>
@@ -47,12 +48,12 @@
             <td>
                 <ul>
                     <li>Recuperar los detalles y los pasos de los procesos y del producto </li>
-                    <li>Verificación de los pasos mediante checklist entre las 3 personas involucradas en en este proceso.</li>
-                    <li>Anotar inconformidades (si aplica), dar razones.</li>
+                    <li>Verificación de los pasos mediante checklist entre las 3 personas involucradas en en este proceso</li>
+                    <li>Anotar inconformidades, si aplica, en la plantilla de evaluación</li>
                 </ul>
             </td>
             <td>
-                PPQA 1.1 1.2 2.1 2.2
+                PPQA 1.1, PPQA 1.2, PPQA 2.1, PPQA 2.2
             </td>
         </tr>
         <tr>
@@ -64,18 +65,16 @@
                     <li>Resolver discordancia
                         <ul>
                         <li>Corregir la discordancia</li>
-                        <li> cambiar descripción/estándares</li>
+                        <li>Cambiar descripción/estándares</li>
                         <li>Anotar exención </li>
                         </ul>
                    </li>
-                    
                 </ul>
             </td>
-           </tr>
-           
             <td>
-                PPQA 2.1 3.3
+                PPQA 2.1
             </td>
+           </tr>
         </tr>
     </tbody>
 </table>
