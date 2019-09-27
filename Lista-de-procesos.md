@@ -25,7 +25,7 @@
 * <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP16-Modificar-Baseline-(V1.0)">DEP16 - Modificar Baseline</a>
 * <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP17-Auditor%C3%ADa-de-Manejo-de-la-Configuraci%C3%B3n-(V1.0)">DEP17 - Proceso para auditar el Manejo de la Configuración</a>
 * <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP18-Crear-solicitud-de-cambio-a-nivel-controlado">DEP18 - Crear solicitud de cambio a nivel controlado</a>
-* <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP19-Revisi%C3%B3n-de-solicitudes-de-cambios-al-CMS-(V1.0)">DEP19 - Revisión de solicitudes de cambios al CMS</a>
+* <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP19-Revisi%C3%B3n-de-solicitudes-de-cambios-al-nivel-controlado-(V1.0)">DEP19 - Revisión de solicitudes de cambios al CMS</a>
 
 
 ## Procesos para Program Managers
