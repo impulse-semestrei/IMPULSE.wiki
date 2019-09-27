@@ -68,7 +68,7 @@
                 </ul>
             </td>
             <td>
-                -
+                N.A.
             </td>
         </tr>
     </tbody>
