@@ -62,6 +62,11 @@
             </td>
             <td>
                 <ul>
+                    <li>Agendar junta entre auditados y auditores
+                        <ul>
+                        <li>Discutir no conformidades del proceso/producto</li>
+                        </ul>
+                   </li>
                     <li>Resolver discordancia
                         <ul>
                         <li>Corregir la discordancia</li>
@@ -69,10 +74,26 @@
                         <li>Anotar exención </li>
                         </ul>
                    </li>
+                    <li>Registrar comentarios de la junta en el informe
+                   </li>
                 </ul>
             </td>
             <td>
                 PPQA 2.1
+            </td>
+           </tr>
+        <tr>
+            <td>
+                4.- Registro de la auditoría
+            </td>
+            <td>
+                <ul>
+                    <li>Registrar la consultoría según la guía de auditoría
+                   </li>
+                </ul>
+            </td>
+            <td>
+                PPQA 2.2
             </td>
            </tr>
         </tr>
