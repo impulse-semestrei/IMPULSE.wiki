@@ -35,7 +35,7 @@
                         </ul>
             </td>
             <td>
-                Pendiente
+                RKM (1.1)
             </td>
         </tr>
         <tr>
@@ -51,7 +51,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                RKM (1.1)
             </td>
         </tr>
         <tr>
@@ -66,7 +66,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                DAR (1.3)
             </td>
         </tr>
          <tr>
