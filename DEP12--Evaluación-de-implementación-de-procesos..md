@@ -5,11 +5,11 @@
 
 # Criterios de entrada
 * Fin de iteración
-* Procesos de revisión.
-* Producto terminado
+* Procesos a revisar o producto terminado
 * 2 Compañeros que no hayan tenido participación
 * 1 compañero que haya participado
-* Plantilla de Informe de Evaluación disponible
+* Plantilla de [Informe de Evaluación](https://docs.google.com/document/d/1RTcvYcHhXMkT6eoMaXaedTm6ch5MG7Y_19migyIeHzU/edit) disponible
+* [Guía de Auditoría PPQA](https://docs.google.com/document/d/1eejQIdPWSxOWSDVlAS7-H7tnskDch8qlDedJa6snRQI/edit#) disponible
 
 # Tabla de especificación
 <table>
