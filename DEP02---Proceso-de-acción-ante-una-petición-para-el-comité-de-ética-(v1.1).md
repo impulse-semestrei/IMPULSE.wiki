@@ -75,11 +75,11 @@
             </td>
             <td>
                 <ul>
-                    <li>En caso de tener un problema de consecuencias legales o de ser relevante a vinculación, enviar un correo a Estéfano para notificarlo de la situación</li>
+                    <li>En caso de tener un problema de consecuencias legales o de ser relevante a vinculación, enviar un correo a Stephano para notificarlo de la situación</li>
                 </ul>
             </td>
             <td>
-               Pendiente
+               IPM (2.1)
             </td>
         </tr>
         <tr>
@@ -93,7 +93,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                PP (3.3)
             </td>
         </tr>
     </tbody>
