@@ -32,7 +32,7 @@
                 </ul>
             </td>
             <td>
-                Vacío
+               
             </td>
         </tr>
         <tr>
