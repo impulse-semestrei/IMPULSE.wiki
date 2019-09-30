@@ -28,7 +28,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollar el controlador para la solución de Back-End (<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.ngttq2cb29tj">Guía de Modelo Back-End</a></li>
+                    <li>Desarrollar el controlador para la solución de Back-End (<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.ngttq2cb29tj">Guía de Modelo Back-End</a>)</li>
                 </ul>
             </td>
             <td>
