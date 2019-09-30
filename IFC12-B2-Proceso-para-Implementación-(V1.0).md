@@ -16,6 +16,7 @@
             <td>
                 <h3>Pasos</h3>
             </td>
+               N.A.
             <td>
                 <h3>P.A</h3>
             </td>
