@@ -51,8 +51,8 @@
             </td>
             <td>
                 <ul>
-                    <li>Analizar en equipo la eficacia del cambio considerando la necesidad que lo origina</li>
-                    <li>Evaluar impacto del cambio en el proyecto(<a href="#">guia para calcular impacto de cambio</a>)</li>
+                    <li>Evaluar impacto del cambio en el proyecto(<a href="#">proceso para calcular impacto de cambio</a>)</li>
+                   <li>Hacerle saber a involucrados el cambio sobre el impacto de dicho cambio(stakeholders)</li>
                 </ul>
             </td>
             <td>
