@@ -2,5 +2,3 @@
 * Listas: tablas de html
 * Descripciones: html
 * Documentación: html
-
-* No se guardan los wireframes
