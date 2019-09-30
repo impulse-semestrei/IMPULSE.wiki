@@ -58,7 +58,7 @@
         </tr>
         <tr>
             <td>
-                3.- Feedback
+                3.- Retroalimentación
             </td>
             <td>
                 <ul>
