@@ -1,5 +1,5 @@
 * Mockups: imagen
 * Diagramas: imagen
-* Listas: csv
+* Listas: tablas de html
 * Descripciones: html
 * Documentación: html
