@@ -4,7 +4,7 @@
 * Implementar trazabilidad
 
 # Criterios de entrada
-* Productos de trabajo, incluyendo documentos de descripción
+* Productos de trabajo, incluyendo código, documentos de descripción y documentación.
 
 # Tabla de especificación
 <table>
