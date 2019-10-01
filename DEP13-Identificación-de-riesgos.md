@@ -26,13 +26,8 @@
     </thead>
     <tbody>
         <tr>
-            <td> 1.- Obtener versión más reciente del plan de riesgos. </td>
-            <td> Seguir <a href="https://github.com/impulse-semestrei/Rescate/wiki/RE7---Edici%C3%B3n-De-Elementos-De-Configuraci%C3%B3n-(V1.0)">proceso de cambios a Elementos de Configuración</a>. </td>
-            <td> CM SG 2 </td>
-        </tr>
-        <tr>
             <td>
-                2.-Identificación
+                1.-Identificación
             </td>
             <td>
                 <ul>
@@ -63,7 +58,7 @@
         </tr>
         <tr>
             <td>
-                3.- Análisis
+                2.- Análisis
             </td>
             <td>
                <ul>
@@ -87,7 +82,7 @@
         </tr>
         <tr>
             <td>
-                4.- Estrategia
+                3.- Estrategia
             </td>
             <td>
                 <ul>
