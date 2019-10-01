@@ -7,7 +7,7 @@
 
 # Criterios de entrada
 * El riesgo debe impactar directamente o indirectamente la trayectoria de los objetivos del proyecto.
-* Documentos de riesgos actual debe estar en el CMS.
+* El riesgo no debe estar en el documento de riesgos actual en el CMS.
 
 # Tabla de especificación
 <table>
