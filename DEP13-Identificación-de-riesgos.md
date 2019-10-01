@@ -43,8 +43,7 @@
                     <li> Project External risk. (PER)</li>
                     </ol>
                    </li>
-                    <li>Identificar condiciones en las que ocurrirá riesgo.</li>
-<li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgos.</a></li>
+                    <li>Registrar en plan de riesgo del proyecto correspondiente.</li>
                 </ul>
             </td>
             <td>
