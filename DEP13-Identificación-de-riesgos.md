@@ -70,7 +70,7 @@
                         <li>3 alto impacto, no podríamos trabajar totalmente o casi por completo.</li>
                     </ol>
                     </li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgo.</a></li>
+                    <li>Registrar en plan de riesgo del proyecto correspondiente.</li>
                 </ul>
             </td>
             <td>
@@ -89,7 +89,7 @@
                     <li>Determinar estrategias para la mitigación del riesgo.</li>
                     <li>Determinar plan de contigencia (si aplica).</li>
                     <li>Prioritizar riesgos.</li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgo.</a></li>
+                    <li>Registrar en plan de riesgo del proyecto correspondiente.</li>
                 </ul>
             </td>
             <td>
