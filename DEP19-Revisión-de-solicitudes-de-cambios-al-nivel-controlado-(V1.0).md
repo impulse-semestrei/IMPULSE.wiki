@@ -43,7 +43,14 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar impacto del cambio</li>
+                    <li>
+			Revisar impacto del cambio
+			    <ul>
+				<li>Revisar riesgos: Seguir <a href="">proceso de monitoreo de riesgos</a></li>
+				<li>Revisar alcance: Revisar que no se agreguen work items que no se puedan realizar en tiempo y costo</li>
+				<li>Revisar dirección: Revisar los objetivos del proyecto y verificar que el cambio se apegue a ellos</li>
+			    </ul>
+		    </li>
                     <li>Si es necesario, terminar el proceso y documentar las razones de rechazo en la solicitud de cambio. También cambiar el estado de la solicitud de cambio a rechazada.</li>
                 </ul>
             </td>
