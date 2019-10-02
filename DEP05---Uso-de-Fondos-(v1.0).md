@@ -42,7 +42,7 @@
                 </ul>
             </td>
             <td>
-                Vacío 
+                P.P 2.4 
             </td>
         </tr>
         <tr>
@@ -56,7 +56,7 @@
                 </ul>
             </td>
             <td>
-               Vacío
+               P.P 2.4
             </td>
         </tr>
         <tr>
@@ -96,7 +96,21 @@
                 </ul>
             </td>
             <td>
-               Vacío
+               C.M 2.2 
+            </td>
+        </tr>
+        <tr>
+            <td>
+                6.- Actualizar el excel con las finanzas del proyecto. 
+            </td>
+            <td>
+                <ul>
+                    <li>Ingresar la cantidad acordada bajo el rubro de costos.</li>
+                    <li>Pegar una foto del recibo en la hoja de recibos</li>
+                </ul>
+            </td>
+            <td>
+               C.M 2.2, P.P 2.4
             </td>
         </tr>
     </tbody>
