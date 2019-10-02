@@ -58,6 +58,7 @@
 <ul>
 <li>Minuta de análisis</li>
 </ul>
+<li>Actualizar Bitácora de Cambios asignándole el impacto identificado a esa petición de cambio</li>
 </li>
                 </ul>
             </td>
@@ -70,3 +71,4 @@
 
 # Resultado
 * Minuta de análisis
+* Bitácora de cambios actualizada
