@@ -69,7 +69,7 @@
                 </ul>
             </td>
             <td>
-               Vacío
+               C.M 2.2
             </td>
         </tr>
         <tr>
@@ -82,7 +82,7 @@
                 </ul>
             </td>
             <td>
-               Vacío
+               C.M 2.2
             </td>
         </tr>
         <tr>
