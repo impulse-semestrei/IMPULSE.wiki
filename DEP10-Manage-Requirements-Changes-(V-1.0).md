@@ -51,7 +51,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Evaluar impacto del cambio en el proyecto(<a href="#">proceso para calcular impacto de cambio</a>)</li>
+                    <li>Evaluar impacto del cambio en el proyecto(<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP26-Calcular-Impacto-de-Cambio-(V-1.0)">proceso para calcular impacto de cambio</a>)</li>
                    <li>Hacerle saber a involucrados el cambio sobre el impacto de dicho cambio(stakeholders)</li>
                 </ul>
             </td>
