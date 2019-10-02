@@ -1,6 +1,6 @@
 ﻿# Propósito
 * Eficientar la estimación de trabajo
-* Asignar horas de trabajo
+* Asignar un estimado de horas de trabajo a las historias de usuario del proyecto.
 
 # Criterios de entrada
 * Requerimientos priorizado
@@ -28,7 +28,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Asignar user stories:</li>
+                    <li>Asignar agile points a user stories:</li>
                     <ul>
                         <li>Seguir las acciones recomendadas en la <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-asignaci%C3%B3n-de-Agile-Points">guía anexa</li>
                     </ul>
@@ -44,9 +44,10 @@
             </td>
             <td>
                 <ul>
-                    <li>Ingresar User Stories con Agile Points a tabla de WBS</li>
-                    <li>Asignar estimado de horas de User Stories</li>
-                    <li>Actualizar estimados de iteración</li>
+                    <li>Asignar un estimado de horas para cada work item del WBS con base en los Agile Points previamente asignados</li>
+                    <li>Agrupar los work items en paquetes de manera que la suma de sus horas no exceda el total para un día de trabajo.</li>
+                    <li>Sumar las horas totales de todos los paquetes de trabajo.</li>
+                    <li>Registrar las horas estimadas en el burndown chart del proyecto.</li>
                 </ul>
             </td>
             <td>
@@ -59,4 +60,6 @@
 </table>
 
 # Resultado
-* User stories con Agile Points y estimaciones
+* User stories con Agile Points.
+* Paquetes de work items con estimados de horas.
+* Burndown chart de horas de trabajo actualizado.
