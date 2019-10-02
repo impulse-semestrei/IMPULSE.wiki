@@ -47,8 +47,8 @@
             </td>
             <td>
                 <ul>
-                    <li>Analizar Alcance (Tiempo y Costo) Link proceso esfuerzo</li>
-                    <li>Analizar Riesgos para contrlarlos Link proceso riesgos</li>
+                    <li>Analizar Alcance (Tiempo y Costo) <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP04---Estimación-de-esfuerzo-(V1.1)">Link proceso esfuerzo</a></li>
+                    <li>Analizar Riesgos para contrlarlos <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP13-Identificación-de-riesgos">Link proceso riesgos</a></li>
                     <li>Analizar Dirección de a cuerdo a los objetivos
 <ul>
 <li>Revisar que no salga de las necesidades (Epics)</li>
