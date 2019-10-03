@@ -69,7 +69,7 @@
             <td>4.- Rezalizar el cambio</td>
             <td>
                 <ul>
-                    <li>Integrar cambios con la línea base (<a href="">link?</a>)</li>
+                    <li>Integrar cambios con la línea base</li>
                     <li>Cambiar el status de la solicitud de cambio</li>
                     <li>Hacer pruebas necesarias (<a href="">pruebas en ambiente de producción</a>)</li>
                 </ul>
