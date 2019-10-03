@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Transformar la necesidad a user story</li>
+                    <li>Transformar la necesidad a user story(<a href="seguir guia para definir US">link</a>)</li>
                 </ul>
             </td>
             <td>
@@ -55,7 +55,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Mapear user story a necesidad</li>
+                    <li>Mapear user story a necesidad(<a href="">link</a>)</li>
                 </ul>
             </td>
             <td>
@@ -66,5 +66,6 @@
 </table>
 
 # Resultado
- Lista de user stories a aprobar actualizada.
-Tabla de mapeo de necesidades actualizada
+Lista de user stories a aprobar actualizada.
+<br>
+Tabla de mapeo de necesidades actualizada(<a href="">link</a>)
