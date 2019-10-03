@@ -47,7 +47,7 @@
                     <li>Por cada elemento de configuración: </li>
                         <ul>
                             <li>Dependencias entre los productos de trabajo dentro de los elementos de configuración</li>
-                            <li>Formato (<a href="#">guía</a>)</li>
+                            <li>Formato (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP15-Definir-elementos-de-configuraci%C3%B3n-(V1.0)">ver en proceso de definir elementos de configuración</a>)</li>
                             <li>Nivel de control</li>
                         </ul>
                 </ul>
