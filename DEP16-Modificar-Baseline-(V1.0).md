@@ -71,7 +71,7 @@
                 <ul>
                     <li>Integrar cambios con la línea base</li>
                     <li>Cambiar el status de la solicitud de cambio</li>
-                    <li>Hacer pruebas necesarias (<a href="">pruebas en ambiente de producción</a>)</li>
+                    <li>Hacer pruebas necesarias (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit">pruebas de integración</a>)</li>
                 </ul>
             </td>
             <td>
