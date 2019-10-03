@@ -42,8 +42,8 @@
             <td>
                 <ul>
                     <li>Tomar cambios que se pueden revisar en tiempo razonable</li>
-                    <li>Condensar los cambios en uno solo</li>
-                    <li>Hacer solicitud de cambio</li>
+                    <li>Condensar los cambios en una sola solicitud</li>
+                    <li>Hacer solicitud de cambio (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP25-Uso-de-git-para-hacer-peticiones-de-cambios-(V1.0)">proceso para hacer solicitudes de cambio</a>)</li>
                 </ul>
             </td>
             <td>
