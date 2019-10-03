@@ -36,4 +36,4 @@
 * <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP02---Proceso-de-acci%C3%B3n-ante-una-petici%C3%B3n-para-el-comit%C3%A9-de-%C3%A9tica-(v1.1)">DEP02 Proceso de acción ante una petición para el comité de ética</a>
 
 ## Procesos sin asignación
-* <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP12--Evaluaci%C3%B3n-de-implementaci%C3%B3n-de-procesos.">DEP12 - Evaluación de implementación de procesos</a>
+* <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP12--Evaluaci%C3%B3n-de-implementaci%C3%B3n-de-procesos.-(v1.3)">DEP12 - Evaluación de implementación de procesos</a>
