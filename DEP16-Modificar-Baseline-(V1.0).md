@@ -4,7 +4,7 @@
 * Poder recuperar versiones anteriores
 
 # Criterios de entrada
-* Solicitud de cambio con los datos adecuados (<a href="">guía para hacer pull requests</a>)
+* Solicitud de cambio con los datos adecuados (<a href="">guía para hacer solicitudes de cambio (pull request)</a>)
 * Disponibilidad de todos los miembros del CCB
 
 # Tabla de especificación
