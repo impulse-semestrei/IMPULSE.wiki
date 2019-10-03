@@ -3,7 +3,7 @@
 
 # Criterios de entrada
 * Mayoría del equipo presente.
-* Haber tenido sesión con cliente.
+* Haber tenido sesión con cliente(<a href-"">link a minuta de junta</a>).
 * Tener clara necesidad del cliente.
 * Entender completamente el BPD relacionado con la necesidad.
 
