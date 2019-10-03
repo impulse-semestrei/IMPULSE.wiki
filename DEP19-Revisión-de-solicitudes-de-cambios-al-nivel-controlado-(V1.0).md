@@ -28,7 +28,7 @@
             <td>
                 <ul>
                     <li>Leer contenido de la solicitud</li>
-                    <li>Ejecutar pruebas de integración pertinentes (<a href="">pruebas a realizar antes de integrar</a>)</li>
+                    <li>Ejecutar pruebas de integración pertinentes (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit">pruebas a realizar antes de integrar</a>)</li>
                     <li>Revisar que las dependencias de los cambios se hayan resuelto adecuadamente</li>
                     <li>Si es necesario (si surgió algún problema), terminar el proceso y documentar las razones de rechazo en la solicitud de cambio. También cambiar el estado de la solicitud de cambio a rechazada.</li>
                 </ul>
