@@ -1,4 +1,4 @@
-## Para la entrevista es necesario hacer preguntas para responder lo siguiente de cada postulante:
+## Para la entrevista es necesario hacer preguntas que puedan responder lo siguiente 
 
 1. ¿Qué objetivos tienes para este Rol?
 2. ¿Cómo vas a lograr esos objetivos?
