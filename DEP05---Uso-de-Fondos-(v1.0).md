@@ -101,7 +101,21 @@
         </tr>
         <tr>
             <td>
-                6.- Actualizar el excel con las finanzas del proyecto. 
+                6.- Realizar la compra. 
+            </td>
+            <td>
+                <ul>
+                    <li>Ir a comprar exactamente lo descrito en la propuesta de compra.</li>
+                    <li>Guardar el ticket de la compra</li>
+                </ul>
+            </td>
+            <td>
+               C.M 2.2, P.P 2.4
+            </td>
+        </tr>
+        <tr>
+            <td>
+                7.- Registro de compra y gasto. 
             </td>
             <td>
                 <ul>
