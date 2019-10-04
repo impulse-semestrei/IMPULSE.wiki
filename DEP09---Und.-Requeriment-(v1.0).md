@@ -56,7 +56,7 @@
             </td>
             <td>
                 <ul>
-                   <li>Si el 70% de los elemntos de <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> esta presente, se aprueba, de lo contrario, no se aprueba</li>
+                   <li>Si el 70% de los elementos de <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> esta presente, se aprueba, de lo contrario, no se aprueba</li>
                 </ul>
             </td>
             <td>
