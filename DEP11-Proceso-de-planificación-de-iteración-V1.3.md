@@ -8,6 +8,7 @@
 * Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
 * Materiales presentes: Pizarron, plumones, post-it<br>
 * Work item stack priorizada<br>
+* Documento de commitment</a>
 
 
 # Tabla de especificación
@@ -67,7 +68,8 @@
             <td>
                 <ul>
                     <li>Revisar la sensatez del plan(Sanity check)</li>
-                    <li>Compromiso del equipo</li>
+                     <li>Asegurar Compromiso del equipo</li>
+                    <li>Documentar Compromiso del equipo(<a>Guia para documentar compromiso</a>)</li>
                 </ul>
             </td>
             <td>
@@ -81,3 +83,4 @@
 # Resultado
 * Work item stack actualizado
 * Estimacion actualizada
+* Documento de commitment actualizado
