@@ -71,7 +71,7 @@
                 <ol>
                  <li>Si se aprobo:</li>
                   <li>
-                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=0">link a documento</a>)
+                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive
                   </li>
                   <li>
                    Abrir pestana de 'Informacion de US'
