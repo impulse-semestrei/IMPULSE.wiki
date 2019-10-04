@@ -55,9 +55,9 @@
                 2.- Aprobacion
             </td>
             <td>
-                <ul>
-                    <li>Aprobar <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">Guia para aprobacion de US</a></li>
-                </ul>
+                <ol>
+                   <li>Si el 70% de los elemntos de <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> esta presente, se aprueba, de lo contrario, no se aprueba</li>
+                </ol>
             </td>
             <td>
                 REQM sp1.1
@@ -69,6 +69,7 @@
             </td>
              <td>
                 <ol>
+                 <li>Si se aprobo:</li>
                   <li>
                    Dirigirse a 'TU_Proyecto/RM/Administración US' en drive(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=188728544">link a documento</a>)
                   </li>
