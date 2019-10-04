@@ -60,7 +60,7 @@
             <td>
                     <ul>
                         <li>Votar el cambio</li>
-                        <li>Si la votación fue unánime, el cambio se aprueba. De lo contrario, se documenta en la solicitud de cambio las razones por las que los cambios se rechazaron y se cambia el status de la solicitud (el cambio de status solo se realiza en este paso si se rechazaron los cambios)</li>
+                        <li>Si la votación fue mayoritaria, el cambio se aprueba. De lo contrario, se documenta en la solicitud de cambio las razones por las que los cambios se rechazaron y se cambia el status de la solicitud (el cambio de status solo se realiza en este paso si se rechazaron los cambios)</li>
                     </ul>
             </td>
             <td>CM1.3</td>
