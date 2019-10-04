@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Transformar la necesidad a user story(<a href="seguir guia para definir US">link</a>)</li>
+                    <li>Transformar la necesidad a user story(<a href="https://docs.google.com/document/d/1ILRy0mMrSCJw4AealFDVMTO-JT0uyiH6q0Tju97rG5M/edit#">Seguir guia para definir US</a>)</li>
                 </ul>
             </td>
             <td>
