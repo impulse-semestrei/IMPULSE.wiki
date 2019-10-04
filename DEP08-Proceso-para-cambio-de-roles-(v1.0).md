@@ -46,8 +46,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar Objetivos</li>
-                    <li>Entrevistar a los candidatos</li>
+                    <li>Entrevistar a los candidatos (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-para-entrevistar-a-nuevos-candidatos-de-Rol">Guía para entrevista</a>)</li>
                 </ul>
             </td>
             <td>
