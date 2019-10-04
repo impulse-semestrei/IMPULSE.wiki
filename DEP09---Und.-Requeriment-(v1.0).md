@@ -56,7 +56,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Aprobar <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> Guia para aprobacion de US</li>
+                    <li>Aprobar <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">Guia para aprobacion de US</a></li>
                 </ul>
             </td>
             <td>
