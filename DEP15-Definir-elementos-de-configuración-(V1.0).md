@@ -44,7 +44,7 @@
                 <ul>
                 <li>Agregar en un lugar visible de la documentación los siguientes datos de información:</li>
                 <ul>
-                    <li>ID</li>
+                    <li>ID ((DEP| VOS|VOY)+(Número en la lista)). Por ejemplo, DEP15.</li>
                     <li>Tipo de documento</li>
                     <li>Propósito</li>
                     <li>Descripción: Características, lenguajes y features</li>
