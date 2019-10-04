@@ -83,4 +83,4 @@
 
 # Resultado
 * Cambios en la baseline
-* Registro de la aceptación / rechazo del cambio (status del pull request)
+* Registro de la aceptación / rechazo del cambio (status del pull request en git)
