@@ -90,4 +90,4 @@
 # Resultado
 Lista de user stories a aprobar actualizada.
 <br>
-Tabla de mapeo de necesidades actualizada(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=188728544">link</a>)
+Tabla de mapeo de necesidades actualizada(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=0">link</a>)
