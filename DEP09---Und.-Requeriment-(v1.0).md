@@ -50,6 +50,20 @@
             </td>
         </tr>
        <tr>
+<tr>
+          <td>
+                2.- Aprobacion
+            </td>
+            <td>
+                <ul>
+                    <li>Aprobar <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> Guia para aprobacion de US</li>
+                </ul>
+            </td>
+            <td>
+                REQM sp1.1
+            </td>
+        </tr>
+       <tr>
             <td>
                 3.- Realizar trazabilidad
             </td>
