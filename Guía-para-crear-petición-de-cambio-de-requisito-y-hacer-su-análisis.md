@@ -1,7 +1,9 @@
-# ¿Cómo crear una petición de cambio? 
+# Cosas a tener en cuenta
+* La petición de cambio se tiene que registrar primero en la bitácora de cambios del proyecto, esta guía es para especificar el contenido de la petición.
 
-* Recursos a utilizar
-  * [Plantilla de documento de Petición y Análisis de cambio](https://docs.google.com/document/d/18tMHoEKWxSGz6MW1MykjW5BWzDNuVvuHGmnCcDqK6cM/edit)
+# ¿Cómo crear una petición de cambio?
+Recursos a utilizar
+* [Plantilla de documento de Petición y Análisis de cambio](https://docs.google.com/document/d/18tMHoEKWxSGz6MW1MykjW5BWzDNuVvuHGmnCcDqK6cM/edit)
 
 **Datos a llenar en la petición**
 
