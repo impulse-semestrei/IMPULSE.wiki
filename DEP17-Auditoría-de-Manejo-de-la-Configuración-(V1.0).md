@@ -31,7 +31,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Elegir una muestra representativa de los elementos de configuración de acuerdo a la <a href="#">guía</a></li>
+                    <li>Tomar el 10% de los elementos de configuración. Asegurar que estos incluyan al elemento más usado y al menos usado.</li>
                 </ul>
             </td>
             <td>
@@ -75,7 +75,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Elegir una muestra representativa de los elementos de configuración de acuerdo a la <a href="#">guía</a></li>
+                    <li>Tomar de cada proceso un producto de trabajo aleatoriamente.</li>
                 </ul>
             </td>
             <td>
@@ -88,7 +88,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Por cada elemento de los elementos de configuración evaluar: </li>
+                    <li>Por cada elemento, evaluar: </li>
                         <ul>
                             <li>Formato</li>
                             <li>Contenido</li>
