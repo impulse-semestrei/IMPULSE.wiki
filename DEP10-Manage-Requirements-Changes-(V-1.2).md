@@ -5,7 +5,7 @@
 
 # Criterios de entrada
 * Lista requisitos actual
-* Petición de cambio de requerimientos <a href="https://github.com/impulse-semestrei/Rescate/wiki/Gu%C3%ADa-para-petici%C3%B3n-de-cambio-de-requisito">(link a guía)</a>
+* Petición de cambio de requerimientos <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-para-crear-petición-de-cambio-de-requisito-y-hacer-su-análisis">(link a guía)</a>
 * Mayoría del equipo presente
 * Plan de trabajo actual
 * Bitácora de cambios.
