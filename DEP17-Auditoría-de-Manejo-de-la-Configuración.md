@@ -117,7 +117,7 @@
 </table>
 
 # Resultado
-* Reporte de auditorías
+* Reporte de auditorías siguiendo el <a href="https://docs.google.com/document/d/1SykScRagWdmog7zGZZ6XMakFa0Kt4jpq1WrbDs5-SyI/edit?usp=sharing">formato adecuado</a>
 
 # Versión
 * 1.0
