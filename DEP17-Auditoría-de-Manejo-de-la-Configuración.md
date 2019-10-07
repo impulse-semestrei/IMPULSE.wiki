@@ -1,5 +1,3 @@
-Versión 1.0
-
 ﻿# Propósito
 * Asegurar que la gestión de la configuración sea adecuada
 * Mantener integridad de elementos
@@ -120,3 +118,6 @@ Versión 1.0
 
 # Resultado
 * Reporte de auditorías
+
+# Versión
+* 1.0
