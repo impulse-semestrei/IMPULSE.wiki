@@ -4,7 +4,7 @@
 
 # Criterios de entrada
 * Requerimientos priorizado
-* WBS definido
+* Tener un WBS definido (De no tenerlo, realizar uno de [la siguiente manera )](https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-realizar-un-WBS)
 
 # Tabla de especificación
 <table>
