@@ -1,0 +1,26 @@
+# ¿Cómo crear una petición de cambio? 
+
+* Recursos a utilizar
+  * [Plantilla de documento de Petición y Análisis de cambio](https://docs.google.com/document/d/18tMHoEKWxSGz6MW1MykjW5BWzDNuVvuHGmnCcDqK6cM/edit)
+
+**Datos a llenar en la petición**
+
+* Identificador del cambio a realizar
+  * No debe contener espacios
+  * ID del requerimiento a cambiar
+  * Un espacio
+  * Fecha del Cambio
+  * Ejemplo
+    * UST03-33 07/10/2019
+
+* Detalles del requerimiento a cambiar
+  * ¿Quién?, ¿Qué? y ¿Para qué? (US Explicita)
+  * Agile Points que tiene asignados
+  * Necesidad a la que pertenece
+  * El porqué de estos puntos es simplemente detallar mejor qué se va a cambiar, para que cualquier persona incluso pueda entender.
+
+* Razón del cambio
+
+* ¿Por qué satisface la misma necesidad que el requisito anterior de mejor manera?
+
+A partir de este punto lo único que falta sería hacer el análisis de si aceptar o no el cambio, pero la plantilla recomendada al inicio de la guía ya incluye los puntos que se deben cubrir para hacer el análisis.
