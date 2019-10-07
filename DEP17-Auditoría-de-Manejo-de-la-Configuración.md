@@ -1,4 +1,4 @@
-# Versión
+# Versión 1.0
 
 ﻿# Propósito
 * Asegurar que la gestión de la configuración sea adecuada
