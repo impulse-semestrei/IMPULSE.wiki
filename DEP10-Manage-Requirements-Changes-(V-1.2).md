@@ -2,10 +2,9 @@
 * Control sobre los cambios de requerimientos
 * Ajustar los requisitos a las necesidades del cliente.
 
-
 # Criterios de entrada
 * Lista requisitos actual
-* Petición de cambio de requerimientos <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-para-crear-petición-de-cambio-de-requisito">(link a guía)</a>
+* Documento que tiene la petición de cambio de requerimiento y análisis accesible para editar <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-para-crear-petición-de-cambio-de-requisito">(link a guía)</a>
 * Mayoría del equipo presente
 * Plan de trabajo actual
 * Bitácora de cambios.
