@@ -12,7 +12,7 @@ Recursos a utilizar
   * Fecha del Cambio
 
 * Detalles del requerimiento a cambiar
-  * ¿Quién?, ¿Qué? y ¿Para qué? (US Explicita)
+  * ¿Quién?, ¿Qué? y ¿Para qué? (Enunciado de la US)
   * Agile Points que tiene asignados
   * Necesidad a la que pertenece
   * El porqué de estos puntos es simplemente detallar mejor qué se va a cambiar, para que cualquier persona incluso pueda entender.
