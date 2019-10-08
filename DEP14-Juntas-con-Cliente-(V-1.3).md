@@ -101,7 +101,7 @@
 </table>
 
 # Resultado
-* Minuta y compromisos firmados
+* Minuta (Tu_Proyecto/Recursos/Minutas con cliente)
 
 # Plan de revisión
 * Validar inicio y fin de cada fase
