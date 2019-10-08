@@ -11,9 +11,6 @@
 * Bitácora de cambios.
 * Matriz de trazabilidad
 
-
-
-
 # Tabla de especificación
 <table>
     <thead>
