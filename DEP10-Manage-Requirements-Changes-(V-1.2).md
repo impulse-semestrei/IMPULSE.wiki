@@ -48,8 +48,10 @@
             </td>
             <td>
                 <ul>
-                    <li>Evaluar impacto del cambio en el proyecto(<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP26-Calcular-Impacto-de-Cambio-(V-1.0)">proceso para calcular impacto de cambio</a>)</li>
-                   <li>Hacerle saber a involucrados el impacto de dicho cambio(stakeholders)</li>
+                    <li>Realizar análisis de la petición del cambio</li>
+                    <ul>
+                        <li>Evaluar impacto del cambio en el proyecto (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP26-Calcular-Impacto-de-Cambio-(V-1.0)">proceso para calcular impacto de cambio</a>)</li>
+                    </ul>
                 </ul>
             </td>
             <td>
@@ -73,6 +75,7 @@
                                <li>Actualizar baseline (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP16-Modificar-Baseline-(V1.0)">seguir proceso de cambio de baseline</a>)</li>                             
                          </ul>
                     </li>
+                   <li>Hacerle saber a los involucrados (stakeholders) la respuesta y el impacto de dicho cambio.</li>
                 </ul>
             </td>
             <td>
