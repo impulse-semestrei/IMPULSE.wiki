@@ -88,6 +88,6 @@
 </table>
 
 # Resultado
-Lista de user stories a aprobar actualizada (<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=2144334590">link</a>).
+Lista de user stories a aprobar actualizada (TU_Proyecto/RM/Administración US/commitment).
 <br>
-Tabla de mapeo de necesidades actualizada(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=0">link</a>)
+Tabla de mapeo de necesidades actualizada(TU_Proyecto/RM/Administración US/Trazabilidad con codigo)
