@@ -175,15 +175,18 @@
 ## Descripción de los roles<br>
 
 <b>Program Manager:</b><br>
+Es la persona que estructura la estrategias y los objetivos de los proyectos y el departamento y evalúa como impacta al departamento. Es responsable de la capacitación y monitoreo del equipo, además de implementar estrategias para el mejor desempeño del departamento.
 <br><br>
 
 <b>Team Leader</b><br>
+Es el encargado de mantener al equipo enfocado en entregar sus elementos de trabajo y que cumpla sus objetivos de la iteración y sus compromisos con el equipo. Además también facilita la comunicación dentro del equipo, se asegura que el equipo tengo todos los recursos necesarios, remueve cualquier impedimento y promueve que el equipo mejore y actualiza sus procesos.
 <br><br>
 
 <b>Product Owner:</b><br>
 Es el representante del cliente dentro del equipo. Representa sus deseos y necesidades y clarifica los detalles concernientes a la implementación. También es el responsable de priorizar las tareas.<br><br>
 
 <b>Architecture Owner:</b><br>
+Es la persona que toma las decisiones sobre la arquitectura del proyecto y facilita la creación y evolución del diseño de la solución. También es el responsable de mitigar los riesgos técnicos dentro del proyecto.
 <br><br>
 
 <b>Team Member:</b><br>
