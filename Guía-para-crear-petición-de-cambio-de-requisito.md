@@ -8,12 +8,8 @@ Recursos a utilizar
 
 **Datos a llenar en la petición**
 * Identificador del cambio a realizar
-  * No debe contener espacios
-  * ID del requerimiento a cambiar
-  * Un espacio
+  * Clave o identificador del requerimiento a cambiar
   * Fecha del Cambio
-  * Ejemplo
-    * UST03-33 07/10/2019
 
 * Detalles del requerimiento a cambiar
   * ¿Quién?, ¿Qué? y ¿Para qué? (US Explicita)
