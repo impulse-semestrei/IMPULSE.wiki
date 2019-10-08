@@ -95,5 +95,5 @@
 * Baseline actualizada
 
 # Evidencias
-* [Documento que contiene Log de cambios, Lista de US y Traceability Matrix del equipo Vostok](https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=0)
-* [Documento que contiene Log de cambios, Lista de US y Traceability Matrix del equipo Voyager](https://docs.google.com/spreadsheets/d/1Yqn6MJB_sThM3Xk6eSHIl3lxlvXS54PMX49fOv7g-68/edit#gid=0)
+* [Documento que contiene Log de cambios, Lista de US y Traceability Matrix del equipo Vostok](https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=168447589)
+* [Documento que contiene Log de cambios, Lista de US y Traceability Matrix del equipo Voyager](https://docs.google.com/spreadsheets/d/1Yqn6MJB_sThM3Xk6eSHIl3lxlvXS54PMX49fOv7g-68/edit#gid=98494132)
