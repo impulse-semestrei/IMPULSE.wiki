@@ -50,11 +50,11 @@
        <tr>
 <tr>
           <td>
-                2.- Aprobacion
+                2.- Verificación
             </td>
             <td>
                 <ul>
-                   <li>Si el 90% de los elementos de <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> esta presente, se aprueba, de lo contrario, no se aprueba</li>
+                   <li>Verificar que el 100% de los elementos de <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> estén presentes.</li>
                 </ul>
             </td>
             <td>
@@ -67,16 +67,15 @@
             </td>
              <td>
                 <ol>
-                 <li>Si se aprobo:</li>
-                  <li>
-                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive
-                  </li>
-                  <li>
-                   Abrir pestana de 'Informacion de US'
-                  </li>
-                  <li>
-                   Llenar los campos con base a la leyenda que se encuentra en dicha pestana
-                  </li>
+                   <li>
+                       Dirigirse a 'TU_Proyecto/RM/Administración US' en drive
+                   </li>
+                   <li>
+                       Abrir pestaña de 'Informacion de US'
+                   </li>
+                   <li>
+                       Llenar los campos con base a la leyenda que se encuentra en dicha pestana
+                   </li>
                 </ol>
             <td>
                REQM SP 1.4
@@ -86,5 +85,8 @@
 </table>
 
 # Resultado
-<br>
 Tabla de informacion de US actualizada(TU_Proyecto/RM/Administración US/Informacion de US)
+
+# Evidencia
+* Lista de US equipo Voyager
+* Lista de US equipo Vostok
