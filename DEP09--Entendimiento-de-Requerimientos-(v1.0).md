@@ -88,5 +88,5 @@
 Tabla de informacion de US actualizada(TU_Proyecto/RM/Administración US/Informacion de US)
 
 # Evidencia
-* Lista de US equipo Voyager
-* Lista de US equipo Vostok
+* Lista de US [Equipo Vostok](https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit?usp=sharing)
+* Lista de US [Equipo Voyager](https://docs.google.com/spreadsheets/d/1Yqn6MJB_sThM3Xk6eSHIl3lxlvXS54PMX49fOv7g-68/edit?usp=sharing)
