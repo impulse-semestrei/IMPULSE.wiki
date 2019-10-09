@@ -74,7 +74,7 @@
                    Dirigirse a 'TU_Proyecto/RM/Administración US' en drive
                   </li>
                   <li>
-                   Abrir pestana de 'Requerimientos a aprobar'
+                   Abrir pestana de 'Informacion de US'
                   </li>
                   <li>
                    Llenar los campos con base a la leyenda que se encuentra en dicha pestana
@@ -88,6 +88,5 @@
 </table>
 
 # Resultado
-Lista de user stories a aprobar actualizada (TU_Proyecto/RM/Administración US en la sheet "Requerimientos a aprobar").
 <br>
 Tabla de mapeo de necesidades actualizada(TU_Proyecto/RM/Administración US/Trazabilidad con codigo)
