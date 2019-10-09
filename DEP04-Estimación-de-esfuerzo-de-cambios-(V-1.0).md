@@ -1,5 +1,5 @@
 ﻿# Propósito
-* Eficientar la estimación de trabajo
+* Hacer que sea eficiente la estimación de trabajo
 * Asignar un estimado de horas de trabajo a las historias de usuario del proyecto.
 
 # Criterios de entrada
