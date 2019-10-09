@@ -2,10 +2,8 @@
 * Establecer requerimientos que vayan apegados a las necesidades.
 
 # Criterios de entrada
-* Mayoría del equipo presente.
 * Haber tenido sesión con cliente(Tu_Proyecto/Recursos/Minutas con cliente).
-* Tener clara necesidad del cliente.
-* Entender completamente el BPD relacionado con la necesidad.
+* Necesidad de cliente
 
 # Tabla de especificación
 <table>
