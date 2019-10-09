@@ -89,4 +89,4 @@
 
 # Resultado
 <br>
-Tabla de mapeo de necesidades actualizada(TU_Proyecto/RM/Administración US/Informacion de US)
+Tabla de informacion de US actualizada(TU_Proyecto/RM/Administración US/Informacion de US)
