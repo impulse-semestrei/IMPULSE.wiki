@@ -50,7 +50,7 @@
        <tr>
 <tr>
           <td>
-                2.- Verificación
+                3.- Verificación
             </td>
             <td>
                 <ul>
@@ -63,7 +63,7 @@
         </tr>
        <tr>
             <td>
-                3.- Registrar US
+                4.- Registrar US
             </td>
              <td>
                 <ol>
