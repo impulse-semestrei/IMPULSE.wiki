@@ -2,7 +2,7 @@
 * Establecer requerimientos que vayan apegados a las necesidades.
 
 # Criterios de entrada
-* Haber tenido sesión con cliente(Tu_Proyecto/Recursos/Minutas con cliente).
+* Haber tenido sesión con cliente
 * Necesidad de cliente
 
 # Tabla de especificación
@@ -27,11 +27,11 @@
             </td>
             <td>
                 <ul>
-                    <li>Transformar la necesidad a user story(<a href="https://docs.google.com/document/d/1ILRy0mMrSCJw4AealFDVMTO-JT0uyiH6q0Tju97rG5M/edit#">Seguir guia para definir US</a>)</li>
+                    <li>Transformar la necesidad a user story (<a href="https://docs.google.com/document/d/1ILRy0mMrSCJw4AealFDVMTO-JT0uyiH6q0Tju97rG5M/edit#">Seguir guia para definir US</a>)</li>
                 </ul>
             </td>
             <td>
-                REQM sp1.1
+                REQM SP 1.1
             </td>
         </tr>
         <tr>
@@ -44,7 +44,7 @@
                 </ul>
             </td>
             <td>
-                REQM sp1.1
+                REQM SP 1.1
             </td>
         </tr>
        <tr>
