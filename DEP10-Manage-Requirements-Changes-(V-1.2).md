@@ -38,7 +38,7 @@
                 </ul>
             </td>
             <td>
-                Vacío
+                RM SP 1.1
             </td>
         </tr>
         <tr>
@@ -71,7 +71,6 @@
                               <li>Actualizar lista de US (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guia-para-agregar-US">Seguir guia para agregar US a lista</a>)</li>
                                <li>Actualizar log de cambios (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-llevar-un-control-de-los-cambios-en-las-US">seguir guia de cambios de US</a>)</li>
                                <li>Actualizar plan de trabajo (<a href="#">seguir proceso para actualizar plan de trabajo </a>)</li>
-                               <li>Actualizar baseline (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP16-Modificar-Baseline-(V1.0)">seguir proceso de cambio de baseline</a>)</li>                             
                          </ul>
                     </li>
                    <li>Hacerle saber a los involucrados (stakeholders) la respuesta y el impacto de dicho cambio.</li>
@@ -94,7 +93,6 @@
 * Bitácora de cambios actualizada
 * Matriz de trazabilidad actualizada 
 * Plan de trabajo actualizado
-* Baseline actualizada
 
 # Evidencias
 * [Documento que contiene Log de cambios, Lista de US y Traceability Matrix del equipo Vostok](https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=168447589)
