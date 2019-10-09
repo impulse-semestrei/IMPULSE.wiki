@@ -5,7 +5,7 @@
 # Criterios de entrada
 * Lista requisitos actual
 * Documento que tiene la petición de cambio de requerimiento y análisis accesible para editar <a href="https://github.com/impulse-semestrei/IMPULSE/wiki/Guía-para-crear-petición-de-cambio-de-requisito">(link a guía)</a>
-* Mayoría del equipo presente
+* Mínimo un PO presente
 * Plan de trabajo actual
 * Bitácora de cambios.
 * Matriz de trazabilidad
