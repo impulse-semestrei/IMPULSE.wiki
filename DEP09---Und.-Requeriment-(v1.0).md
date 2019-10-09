@@ -89,4 +89,4 @@
 
 # Resultado
 <br>
-Tabla de mapeo de necesidades actualizada(TU_Proyecto/RM/Administración US/Trazabilidad con codigo)
+Tabla de mapeo de necesidades actualizada(TU_Proyecto/RM/Administración US/Informacion de US)
