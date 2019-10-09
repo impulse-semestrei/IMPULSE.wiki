@@ -63,7 +63,7 @@
         </tr>
        <tr>
             <td>
-                3.- Realizar trazabilidad
+                3.- Registrar US
             </td>
              <td>
                 <ol>
