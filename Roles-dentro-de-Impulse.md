@@ -192,3 +192,7 @@ Es la persona que toma las decisiones sobre la arquitectura del proyecto y facil
 <b>Team Member:</b><br>
 Es aquél responsable de producir la solución para las partes interesadas. Está encargado de realizar pruebas, el análisis, la arquitectura, el diseño, la programación, planear la estimación y cualquier otra actividad necesaria para el proyecto. <br><br>
 
+
+## Responsibility Matrixes
+Se refieren a las parejas como los SCPGs
+![RACI - CMMI](https://i.imgur.com/3bPSqXm.png)
