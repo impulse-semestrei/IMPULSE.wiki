@@ -194,5 +194,7 @@ Es aquél responsable de producir la solución para las partes interesadas. Est�
 
 
 ## Responsibility Matrixes
+### RACI de los roles dentro del departamento
+![RACI Roles](https://i.imgur.com/ea68d9p.png)
 Se refieren a las parejas como los SCPGs
 ![RACI - CMMI](https://i.imgur.com/3bPSqXm.png)
