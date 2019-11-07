@@ -2,7 +2,7 @@
 Tener un objetivo preparado. El objetivo tiene que ser SMART [(ver guía)](https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-hacer-un-Objetivo-SMART).
 
 ## Crear tu plan
-Consulta el [proceso de planificación](https://github.com/impulse-semestrei/IMPULSE/wiki/DEP23---Proceso-de-Planificaci%C3%B3n-(v1.0)) para desarrollar tu objetivo a un plan.
+Consulta la [guía de planificación](https://github.com/impulse-semestrei/IMPULSE/wiki/DEP23---Proceso-de-Planificaci%C3%B3n-(v1.0)) para desarrollar tu objetivo a un plan.
 
 ## Dar seguimiento y registro
 Registra tu objetivo y plan en tu espacio de "Objetivos Individuales", ubicado en:
