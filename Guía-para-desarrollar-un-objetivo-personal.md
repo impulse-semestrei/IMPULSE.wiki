@@ -1,3 +1,6 @@
+# Objetivo
+Permitir a todos los integrantes de Impulse llevar a cabo un plan individual para conseguir sus objetivos.
+
 ## Definición de Objetivo
 Tener un objetivo preparado. El objetivo tiene que ser [SMART](https://github.com/impulse-semestrei/IMPULSE/wiki/Gu%C3%ADa-para-hacer-un-Objetivo-SMART).
 
